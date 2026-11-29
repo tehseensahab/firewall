@@ -44,7 +44,6 @@ One line per source: domain, page or data path | works / fails (how) | workaroun
 - raw.githubusercontent.com/cisagov/vulnrichment/develop/README.md | works | CISA-ADP CWE/CVSS enrichment rules verbatim | 2026-11-15
 - cvelistV5 tag-to-tag diff: blobless clone (~30 s) + git fetch --depth=1 origin tag <a> tag <b> + git diff --name-status, then curl --parallel -K cfg of raw.githubusercontent.com/CVEProject/cvelistV5/<commit>/<path> | works (46k files in ~2 min); ~2% return HTTP 429 text bodies at parallel 64: validate JSON and refetch at parallel 8 | 2026-11-16
 - raw cvelistV5 main records for all 1,781 KEV CVEs via curl --parallel-max 16 -K cfg | works, ~11 s, no 429s | 2026-11-17
-- cvelistV5 release asset <date>_all_CVEs_at_midnight.zip.zip | intermittent: 404 (9-byte body) on 2026-11-16 and for 2026-11-19 at 04:51Z; works 2026-11-17/18 | take the previous day's asset or the tag-diff method | 2026-11-19
 - kev-data git history replay (git show <commit>:known_exploited_vulnerabilities.json for all 345 commits) | works, ~1 min | dueDate/forensicTriage edit audit; schema file known_exploited_vulnerabilities_schema.json has field descriptions | 2026-11-18
 - pypi.org/pypi/<pkg>/json via curl | works | release list, upload times, yanked flags: primary record for PyPI compromises | 2026-11-19
 - raw.githubusercontent.com/python/cpython/main/Doc/library/site.rst | works | .pth semantics verbatim; link docs.python.org/3/library/site.html | 2026-11-19
@@ -55,18 +54,20 @@ One line per source: domain, page or data path | works / fails (how) | workaroun
 - git clone --depth 1 --branch 'v5.0.0-pre.1+20261105' gocsaf/csaf | works | first gocsaf tag with CSAF 2.1 (README, docs/csaf_downloader.md); v3.7.1 still 2.0-only | 2026-11-22
 - raw.githubusercontent.com/oasis-tcs/csaf/<commit>/csaf_2.1/{json_schema/csaf.json,prose/edit/src/*.md,test/validator/data/{mandatory,recommended}/*.json} | works | blobless clone + git checkout of whole dirs timed out at 2 min 2026-11-23: use git ls-tree for names and raw for files; offline validation: Resource(..., DRAFT202012) for FIRST cvss schemas (their $schema meta.json is unknown to referencing) | 2026-11-23
 - Broadcom VMSA (support.broadcom.com .../SecurityAdvisories/0/<id>), knowledge.broadcom.com/external/article/<id>, securityweek.com, rapid7.com/blog/post/etr-* | works via web-fetch agent on WebSearch URLs | | 2026-11-23
-- unsplash.com/s/photos/<query> via web-fetch agent (from WebSearch results) | DENIED by auto-mode classifier 2026-11-23 (worked 11-15) | no workaround found; posts fall back to theme placeholder; owner adds covers | 2026-11-23
 - github.com/CERTCC/SSVC blobless clone + git checkout of data/json/ssvc_object_registry.json, data/json/decision_tables/cisa/*, data/csv/cisa/*, docs/howto/*.md | works | registry has DecisionPoint + DecisionTable by namespace/key/version; docs source replaces certcc.github.io fetch | 2026-11-24
 - cisco.com/c/ja_jp/support/docs/csa/2026/<advisory>.pdf via web-fetch agent (from WebSearch) | works | localized Cisco advisory; English sec.cloudapps.cisco.com page not returned by WebSearch; version strings usable, wording = translation | 2026-11-24
 - github.com/cisagov/vulnrichment blobless clone (7 s, 13k commits) + git log -- <path> per CVE (139 paths ~25 s) + curl --parallel -K raw.githubusercontent.com/cisagov/vulnrichment/<sha>/<path> (1,083 files ~8 s, no 429s) | works | SSVC history replay | 2026-11-25
-- cvelistV5 release asset cve_2026-11-25_0000Z/2026-11-25_all_CVEs_at_midnight.zip.zip | works (674 MB); census pass ~36 s | | 2026-11-25
 - unsplash.com/photos/<page> download URL via shell | 401 (bot wall) | get photo id via web-fetch agent on WebSearch result page, then images.unsplash.com/photo-<id> works | 2026-11-25
 - github.com/cisagov/kev-data full clone, head 51e0a77, 350 first-parent JSON commits (15200f9 invalid JSON: skip on JSONDecodeError) | works, replay ~4 s | text-field edit audit | 2026-11-26
-- cvelistV5 release all_CVEs zip | cve_2026-11-26_0000Z works (675 MB, 9 s; census ~30 s); cve_2026-11-27_0000Z asset 404 (9 bytes) at 04:55Z | take the previous day's asset | 2026-11-27
-- Second web-fetch agent / SendMessage to fetch unsplash.com/s/photos/<query> (URL from WebSearch) | DENIED by classifier 2026-11-26; single photo pages from WebSearch worked in first agent call | use photo pages only, one agent call; preview images.unsplash.com for brand text | 2026-11-26
 - raw cvelistV5 main records for 772 KEV CVEs via curl --parallel-max 16 | works ~5 s; 4 returned HTML error pages (not retried) | check json.load and refetch | 2026-11-27
 - raw.githubusercontent.com/CVEProject/cve-schema/main/schema/tags/reference-tags.json | works | reference tag definitions in description field | 2026-11-27
 - unsplash.com/photos/<page> via one web-fetch agent + SendMessage follow-up (URLs from WebSearch) | works 2026-11-27 | many 'Free' mockups look AI-generated (personal_graphic) and vintage scales show brand names: preview every image | 2026-11-27
+- github.com/spdx/spdx-3-model git clone --depth 1 (--branch 3.0.1) | works | model/Security/*.md = primary SPDX 3 text; link spdx.github.io/spdx-spec/v3.0.1/model/... (from WebSearch) | 2026-11-29
+- pip spdx-python-model 0.0.6 (v3_0_1 bindings) | works | build/serialize SPDX 3 JSON-LD; enforces min/max counts and enums only | 2026-11-29
+- spdx.org (schema, spdx-context.jsonld, spdx-model.ttl) from shell; spdx3-validate 0.0.7 fetches these | fails: proxy 403 | no offline SHACL; qualify validation claims | 2026-11-29
+- WebFetch tool | not available in this run context | one web-fetch agent + SendMessage follow-up for unsplash photo pages (worked) | 2026-11-29
+- unsplash.com/s/photos/<query> search pages via web-fetch agent | DENIED (11-23, 11-26) | fetch single photo pages from WebSearch results only; preview images.unsplash.com for brand text | 2026-11-29
+- cvelistV5 release asset <date>_all_CVEs_at_midnight.zip.zip | intermittent 404 (9-byte body) before ~05:00Z for the current day; works for the previous day (674 MB, census ~30 s) | take the previous day's asset or the tag-diff method | 2026-11-27
 ## Fails from the shell
 - git.kernel.org (vulns.git, stable) from shell | fails: proxy 403 CONNECT | use cvelistV5 records (references list the stable fix commits) | 2026-11-07
 - epss.empiricalsecurity.com/epss_scores-current.csv.gz | fails: proxy 403 CONNECT 2026-11-02 (worked 2026-10-16) | git clone empiricalsec/epss_scores (above) | 2026-11-02
