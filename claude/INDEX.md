@@ -184,3 +184,5 @@ kev-notes-field-parse-links-vendor-advisory-bod-26-04-nvd | KEV notes Field: Par
 cve-no-cvss-score-cisa-ssvc-only-records-epss-fallback | CVE No CVSS Score: 12,528 Records Carry Only CISA SSVC | 2026-11-27 | ["appsec"] | cve no cvss score
 kev-requiredaction-text-variants-ticket-actions-bod-26-04 | KEV requiredAction: Map 45 Text Variants to Ticket Actions | 2026-11-28 | ["security-operations"] | kev requiredaction
 cve-reference-tags-patch-vendor-advisory-fix-link-cvelistv5 | CVE Reference Tags: Only 5% of Records Tag a patch Link | 2026-11-28 | ["appsec"] | cve reference tags
+kev-vendorproject-product-names-cve-affected-cpe-join | KEV vendorProject and product: Why Name Joins Miss 41% | 2026-11-29 | ["security-operations"] | kev vendorproject
+spdx-3-security-profile-cvss-epss-kev-ssvc-vex-json-ld | SPDX 3.0.1 Security Profile: CVSS, EPSS, KEV, SSVC, VEX | 2026-11-29 | ["appsec"] | spdx 3 security profile
