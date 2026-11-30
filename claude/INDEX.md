@@ -186,3 +186,5 @@ kev-requiredaction-text-variants-ticket-actions-bod-26-04 | KEV requiredAction: 
 cve-reference-tags-patch-vendor-advisory-fix-link-cvelistv5 | CVE Reference Tags: Only 5% of Records Tag a patch Link | 2026-11-28 | ["appsec"] | cve reference tags
 kev-vendorproject-product-names-cve-affected-cpe-join | KEV vendorProject and product: Why Name Joins Miss 41% | 2026-11-29 | ["security-operations"] | kev vendorproject
 spdx-3-security-profile-cvss-epss-kev-ssvc-vex-json-ld | SPDX 3.0.1 Security Profile: CVSS, EPSS, KEV, SSVC, VEX | 2026-11-29 | ["appsec"] | spdx 3 security profile
+kev-cwes-field-vs-cve-record-problemtypes-cwe-disagreements | KEV cwes Field vs CVE Record CWE: 161 Entries Disagree | 2026-11-30 | ["security-operations"] | kev cwes
+drupal-install-php-cve-2026-132165-cve-2026-136716-kev | Drupal install.php KEV: CVE-2026-132165 and CVE-2026-136716 | 2026-11-30 | ["appsec"] | drupal install.php cve-2026-132165
