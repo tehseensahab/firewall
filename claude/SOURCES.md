@@ -79,6 +79,9 @@ One line per source: domain, page or data path | works / fails (how) | workaroun
 - cwe.mitre.org/data/definitions/<n>.html via web-fetch | works, but long pages (e.g. 119) return only the top ~30% verbatim | Usage line reliable; do not quote Rationale unless verbatim | 2026-11-30
 - KEV cwes vs cvelistV5 problemTypes for all KEV CVEs (curl --parallel-max 16 -K cfg, 1,808 files) | works ~11 s; 2 newest KEV CVEs had no record | 2026-11-30
 - Hugo extended: curl releases/latest redirect parsing failed; use pinned v0.152.2 tarball | works | 2026-11-30
+## Learned 2026-12-01
+- raw.githubusercontent.com/geoserver/geoserver.github.io/main/_posts/<date>-<slug>.md | works | GeoServer blog primary text (security posts, release posts); geoserver.org from shell returns 000 | 2026-12-01
+- Unsplash mailbox/map motifs (o_XfzXGPaiM, Uk3t05ndSng) via WebSearch + web-fetch agent | works | 2026-12-01
 ## Not available to these runs
 - gsc-wizard / Google Search Console | do not use | | 2026-10-26
 - raw.githubusercontent.com/CVEProject/cve-schema/main/schema/{tags/reference-tags.json,CVE_Record_Format.json} | works | reference tag enum + definitions | 2026-11-28
