@@ -190,3 +190,5 @@ kev-cwes-field-vs-cve-record-problemtypes-cwe-disagreements | KEV cwes Field vs 
 drupal-install-php-cve-2026-132165-cve-2026-136716-kev | Drupal install.php KEV: CVE-2026-132165 and CVE-2026-136716 | 2026-11-30 | ["appsec"] | drupal install.php cve-2026-132165
 kev-multiple-products-resolve-entries-cve-affected-products | KEV Multiple Products: Resolve 89 Entries to Real Products | 2026-12-01 | ["security-operations"] | kev multiple products
 geoserver-cve-2026-120705-cve-2026-129243-kev-wfs-chain-fixed-versions | GeoServer CVE-2026-120705: KEV WFS Chain, Fix in 2.28.6 | 2026-12-01 | ["appsec"] | cve-2026-120705
+osv-schema-ranges-introduced-fixed-last-affected-ghsa | OSV Schema Ranges: introduced, fixed and last_affected | 2026-12-02 | ["appsec"] | osv schema ranges
+ghsa-vs-cve-join-github-advisories-to-kev-and-epss | GHSA vs CVE: Join GitHub Advisories to KEV and EPSS | 2026-12-02 | ["security-operations"] | ghsa vs cve
