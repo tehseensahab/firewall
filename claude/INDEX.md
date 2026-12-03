@@ -192,3 +192,5 @@ kev-multiple-products-resolve-entries-cve-affected-products | KEV Multiple Produ
 geoserver-cve-2026-120705-cve-2026-129243-kev-wfs-chain-fixed-versions | GeoServer CVE-2026-120705: KEV WFS Chain, Fix in 2.28.6 | 2026-12-01 | ["appsec"] | cve-2026-120705
 osv-schema-ranges-introduced-fixed-last-affected-ghsa | OSV Schema Ranges: introduced, fixed and last_affected | 2026-12-02 | ["appsec"] | osv schema ranges
 ghsa-vs-cve-join-github-advisories-to-kev-and-epss | GHSA vs CVE: Join GitHub Advisories to KEV and EPSS | 2026-12-02 | ["security-operations"] | ghsa vs cve
+ghsa-without-cve-triage-no-cve-github-advisories | GHSA Without a CVE: Triage 3,693 Advisories KEV Can't See | 2026-12-03 | ["security-operations"] | ghsa without cve
+osv-git-ranges-commit-hashes-fixed-vs-limit-events | OSV GIT Ranges: Commit Hashes, fixed vs limit Events | 2026-12-03 | ["appsec"] | osv git ranges
