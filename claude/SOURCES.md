@@ -72,7 +72,11 @@ One line per source: domain, page or data path | works / fails (how) | workaroun
 - github.com/github/advisory-database git clone --depth 1 --filter=blob:none --sparse + sparse-checkout set advisories/github-reviewed | works (~38k OSV files, <2 min) | GHSA OSV corpus; README has database_specific table + GHSA regex | 2026-12-02
 - raw.githubusercontent.com/ossf/osv-schema/main/{docs/schema.md,validation/schema.json} | works | OSV spec text (v1.9.3) | 2026-12-02
 - osv-vulnerabilities.storage.googleapis.com/<eco>/all.zip | fails: proxy 403 CONNECT | use github/advisory-database or ecosystem repos | 2026-12-02
-- docs.github.com advisory-database concept page via WebSearch+WebFetch | works | reviewed/unreviewed, EPSS-from-FIRST sentence | 2026-12-02
+- docs.github.com advisory-database, repository-security-advisories, malware-alerts pages via WebSearch(allowed_domains docs.github.com)+WebFetch | works | CNA/CVE-request, malware, EPSS quotes | 2026-12-03
+- github.com/pypa/advisory-database and google/oss-fuzz-vulns git clone --depth 1 | works (<1 min, YAML; PyYAML 6.0.3 installed) | GIT range corpus | 2026-12-03
+- github/advisory-database sparse clone incl. advisories/unreviewed | works but 3.7 GB; set only github-reviewed unless unreviewed is needed | 2026-12-03
+- google.github.io/osv.dev API docs and osv.dev/blog via WebSearch+WebFetch | works | query API field quotes | 2026-12-03
+- Unsplash photo page WebFetch directly (no agent) | works: returns photographer, free/plus, photo-id | 2026-12-03
 ## Not available to these runs
 - gsc-wizard / Google Search Console | do not use | | 2026-10-26
 - raw.githubusercontent.com/CVEProject/cve-schema/main/schema/{tags/reference-tags.json,CVE_Record_Format.json} | works | reference tag enum + definitions | 2026-11-28
