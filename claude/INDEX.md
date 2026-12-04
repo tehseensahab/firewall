@@ -194,3 +194,5 @@ osv-schema-ranges-introduced-fixed-last-affected-ghsa | OSV Schema Ranges: intro
 ghsa-vs-cve-join-github-advisories-to-kev-and-epss | GHSA vs CVE: Join GitHub Advisories to KEV and EPSS | 2026-12-02 | ["security-operations"] | ghsa vs cve
 ghsa-without-cve-triage-no-cve-github-advisories | GHSA Without a CVE: Triage 3,693 Advisories KEV Can't See | 2026-12-03 | ["security-operations"] | ghsa without cve
 osv-git-ranges-commit-hashes-fixed-vs-limit-events | OSV GIT Ranges: Commit Hashes, fixed vs limit Events | 2026-12-03 | ["appsec"] | osv git ranges
+pysec-vs-ghsa-vs-cve-dedupe-pip-audit-before-kev-epss | PYSEC vs GHSA vs CVE: Dedupe pip-audit Before KEV and EPSS | 2026-12-04 | ["security-operations"] | pysec vs ghsa
+osv-scanner-git-submodules-include-git-root-commit-scanning | OSV-Scanner Git Submodules: What --include-git-root Changes | 2026-12-04 | ["appsec"] | osv-scanner submodules
