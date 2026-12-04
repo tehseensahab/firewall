@@ -7,7 +7,6 @@ One line per source: domain, page or data path | works / fails (how) | workaroun
 - raw.githubusercontent.com/cisagov/kev-data/main/known_exploited_vulnerabilities.json | works | KEV catalog incl. forensicTriage, notes, cwes | 2026-10-26
 - raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/<year>/<Nxxx>/CVE-*.json | works | full CNA record (affected, solutions, workarounds, exploits) + CISA ADP SSVC/KEV | 2026-10-26
 - raw.githubusercontent.com/OWASP/CheatSheetSeries/master/cheatsheets/*.md | works | link cheatsheetseries.owasp.org page in posts | 2026-10-28
-- cvelistV5 path for a KEV CVE with no CNA record yet (e.g. 2026/118xxx/CVE-2026-118527) | 404 | KEV shortDescription is then the only primary text; say so in the post | 2026-10-31
 - Go module downloads (go get, GOPROXY=direct) | denied by the auto-mode classifier 2026-11-06; proxy.golang.org DNS fails | read library source via raw and port the logic to Python (label as a port) | 2026-11-06
 - github.com/empiricalsec/epss_scores partial clone (blob:none, no-checkout) + git checkout HEAD -- <year>/epss_scores-YYYY-MM-DD.csv.gz | works | every daily file since 2021 + beta_scores/ (EPSS v5 beta, model v2026.05.12); first line = #model_version,score_date | 2026-11-06
 - github.com/CVEProject/cvelistV5 partial clone (blob:none, no-checkout) | works in ~3 s | gives full file list (git ls-tree); fetch blobs with parallel curl of raw.githubusercontent.com/CVEProject/cvelistV5/<commit>/cves/... (xargs -P 24: 1,000 files in seconds); per-path git checkout of 1,000 blobs timed out | 2026-11-02
@@ -16,21 +15,14 @@ One line per source: domain, page or data path | works / fails (how) | workaroun
 - github.com/CVEProject/cvelistV5/releases/download/<tag>/<date>_all_CVEs_at_midnight.zip.zip | works (652 MB in ~24 s) | full corpus; stream inner cves.zip with python zipfile (~30 s per pass) for corpus-wide counts | 2026-11-05
 - raw.githubusercontent.com/CVEProject/cve-schema/main/{schema/CVE_Record_Format.json,rfds/*.md}; package-url/purl-spec (types/*-definition.json, docs/specification/standard/*, docs/decisions/*) | works | | 2026-11-05
 - raw.githubusercontent.com/CVEProject/cvelistV5/main/{cves/delta.json,cves/deltaLog.json (36.8 MB),.github/workflows/*.yml,.github/workflows/dist/index.js} | works | change feed + tooling source | 2026-11-08
-- github.com/CVEProject/cvelistV5/releases/download/cve_<date>_<HH>00Z/<date>_delta_CVEs_at_<HH>00Z.zip | works | hourly cumulative-since-midnight delta zip; git ls-remote --tags lists tags | 2026-11-08
-- github.com/cisagov/kev-data full git clone (3 MB, 6 s; default branch develop) | works | every catalog version since 2025-01-27 via git show <commit>:known_exploited_vulnerabilities.json; field-history replays | 2026-11-10
 - raw.githubusercontent.com/aquasecurity/trivy/v0.76.2/{docs/guide/supply-chain/vex/*.md,pkg/vex/oci/oci.go,pkg/oci/artifact.go} | works | VEX docs + OCI discovery source; link github.com blob at tag (trivy.dev URLs unverified) | 2026-11-11
 - raw.githubusercontent.com/sigstore/cosign/v3.1.4/{CHANGELOG.md,doc/cosign_*.md,cmd/cosign/cli/options/*.go} | works | flag defaults, predicate type map | 2026-11-11
 - raw.githubusercontent.com/sigstore/docs/main/content/en/cosign/verifying/attestation.md | works | link docs.sigstore.dev/cosign/verifying/attestation/ | 2026-11-11
 - github.com HTML pages via curl | 403 from proxy | raw.githubusercontent.com for content | 2026-11-11
 - github.com/openvex/vexctl git clone --depth 1 --branch <tag> + raw openvex/go-vex/<tag>/pkg/... | works | vexctl source (internal/cmd, pkg/ctl, examples); git ls-remote --tags for latest | 2026-11-12
 - github.com/<org>/<repo>/releases/download/... binaries (e.g. vexctl-linux-amd64) | download denied by auto-mode classifier ("Code from External") | read source at the tag; port logic to Python and label it | 2026-11-12
-- firewallsync.com/posts/<slug>/?v=<commit> via shell curl | works 2026-11-15 (200; earlier runs got proxy 403); WebFetch still PROVENANCE_REQUIRED for some URLs | use curl + grep h1/cover_hu for the live check | 2026-11-15
 - cvelistV5 release zip corpus passes (stream inner cves.zip; filter by assignerShortName, problemTypes, metrics; venv cvss lib for recomputation) | works, 663 MB ~20 s, ~50 s per full pass | | 2026-11-15
-- cwe.mitre.org from shell (cwec_latest.xml.zip) | fails: proxy 403 CONNECT | WebSearch + WebFetch cwe.mitre.org/data/definitions/<n> and top25 archive pages (work) | 2026-11-15
-- raw.githubusercontent.com/cisagov/vulnrichment/develop/README.md | works | CISA-ADP CWE/CVSS enrichment rules verbatim | 2026-11-15
 - cvelistV5 tag-to-tag diff: blobless clone (~30 s) + git fetch --depth=1 origin tag <a> tag <b> + git diff --name-status, then curl --parallel -K cfg of raw.githubusercontent.com/CVEProject/cvelistV5/<commit>/<path> | works (46k files in ~2 min); ~2% return HTTP 429 text bodies at parallel 64: validate JSON and refetch at parallel 8 | 2026-11-16
-- raw cvelistV5 main records for all 1,781 KEV CVEs via curl --parallel-max 16 -K cfg | works, ~11 s, no 429s | 2026-11-17
-- kev-data git history replay (git show <commit>:known_exploited_vulnerabilities.json for all 345 commits) | works, ~1 min | dueDate/forensicTriage edit audit; schema file known_exploited_vulnerabilities_schema.json has field descriptions | 2026-11-18
 - raw openvex/go-vex/<tag>/pkg/vex/*.go + git clone --depth 1 go-vex main (pkg/validate) and vexctl main | works | statement struct, SortStatements, unreleased validator; local `go run` of stdlib-only programs works (Go 1.24.7) | 2026-11-20
 - git clone --depth 1 --branch <tag> gocsaf/csaf + copy csaf/{advisory,models,cvss*enums,util}.go, internal/misc, util NWriter into a scratch module (module github.com/gocsaf/csaf/v3), GOPROXY=off go build | works | runs the exact decoder Trivy uses without go get | 2026-11-21
 - git clone --filter=blob:none oasis-tcs/csaf + checkout csaf_2.0/referenced_schema (FIRST cvss schemas) | works | offline CSAF 2.0 schema validation via referencing.Registry; csaf_2.1/prose/share/csaf-v2.1-draft.md = CS01 2026-11-09 | 2026-11-21
@@ -52,7 +44,6 @@ One line per source: domain, page or data path | works / fails (how) | workaroun
 - security.access.redhat.com / access.redhat.com CSAF VEX files from shell | no connection (000) | describe from Red Hat blog posts via WebSearch (redhat.com/<locale>/blog/...); localized copies fetch fine | 2026-11-05
 ## WebFetch (after WebSearch)
 - cisa.gov/known-exploited-vulnerabilities | works via WebSearch+WebFetch | KEV criteria verbatim | 2026-11-07
-- research.empiricalsecurity.com/research/* (EPSS V5 post), EIN Presswire syndications of Empirical releases | works via WebSearch+WebFetch | vendor claims; first.org has no v5 page in search results 2026-11-06 | 2026-11-06
 - bleepingcomputer.com, thehackernews.com, csoonline.com articles | works (bleepingcomputer SERVER_ERROR once 2026-10-27) | press context only; attribute; infosecurity-magazine.com, securityaffairs.com work | 2026-10-27 (bleepingcomputer non-amp URL: client_error 2026-10-30; try /amp/)
 - rapid7.com/blog/post/etr-*, theregister.com/a/<id>, cyber.gc.ca/en/alerts-advisories/*, csa.gov.sg/alerts-and-advisories/alerts/* | works | Rapid7 reproduces vendor version tables (qualify); cyber.gc.ca/CSA SG are government alerts with update dates | 2026-10-31
 - first.org/cvss/v4.0/specification-document | works via WebSearch (allowed_domains first.org) + WebFetch; page is 138k chars, use offset 100000 for Supplemental Table 23 | | 2026-11-14
@@ -74,7 +65,6 @@ One line per source: domain, page or data path | works / fails (how) | workaroun
 - osv-vulnerabilities.storage.googleapis.com/<eco>/all.zip | fails: proxy 403 CONNECT | use github/advisory-database or ecosystem repos | 2026-12-02
 - docs.github.com advisory-database, repository-security-advisories, malware-alerts pages via WebSearch(allowed_domains docs.github.com)+WebFetch | works | CNA/CVE-request, malware, EPSS quotes | 2026-12-03
 - github.com/pypa/advisory-database and google/oss-fuzz-vulns git clone --depth 1 | works (<1 min, YAML; PyYAML 6.0.3 installed) | GIT range corpus | 2026-12-03
-- github/advisory-database sparse clone incl. advisories/unreviewed | works but 3.7 GB; set only github-reviewed unless unreviewed is needed | 2026-12-03
 - google.github.io/osv.dev API docs and osv.dev/blog via WebSearch+WebFetch | works | query API field quotes | 2026-12-03
 - Unsplash photo page WebFetch directly (no agent) | works: returns photographer, free/plus, photo-id | 2026-12-03
 ## Not available to these runs
@@ -82,3 +72,9 @@ One line per source: domain, page or data path | works / fails (how) | workaroun
 - raw.githubusercontent.com/CVEProject/cve-schema/main/schema/{tags/reference-tags.json,CVE_Record_Format.json} | works | reference tag enum + definitions | 2026-11-28
 - firewallsync.com/posts/<slug>/?v=<commit> via curl -m 20 | works ~3 min after push | live QA (never use sleep >100 s in one call: 2 min tool timeout) | 2026-11-28
 
+## Learned 2026-12-04
+- pypi.org/pypi/<pkg>/<ver>/json from shell (curl, pip-audit -s pypi) | works | live vulnerabilities array with merged aliases; pip-audit 2.10.1 runs with -r req --no-deps --disable-pip | 2026-12-04
+- api.osv.dev (pip-audit -s osv, any shell query) | fails: proxy 403 CONNECT | use pip-audit -s pypi or OSV data repos; quote osv.dev API docs via WebSearch+WebFetch google.github.io/osv.dev | 2026-12-04
+- github.com/google/osv-scanner: blobless clone + git checkout of whole dirs times out; use git clone --depth 1 --filter=blob:limit=200k --sparse + sparse-checkout set --no-cone of needed dirs, then git fetch --depth 1 origin tag <tag> and git show <tag>:<path> | works | 2026-12-04
+- raw.githubusercontent.com/go-git/go-git/<tag>/submodule.go | works | go-git source for submodule status semantics | 2026-12-04
+- Shell gotcha: `cd $S && (...) &` backgrounds the cd too; later commands in the same call run in the repo dir (stray kev.json/epss clone landed in the repo once). Use absolute paths for every output file | 2026-12-04
