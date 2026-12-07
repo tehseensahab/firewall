@@ -48,6 +48,7 @@ Qualified: lab hop counts (model, not EC2); hostNetwork not blocked (inference).
 ## Build / QC
 - Hugo 0.171.1 fails on this theme (.Site.Data removed) — use 0.152.2 extended (logged in SOURCES.md). Build clean, 985 pages; all /posts/ links in new post and SSRF post resolve.
 - First cover (Bob Brewer zlMHJOdGCdE containers) showed Hapag-Lloyd/Florens/TAL logos -> replaced with pl6My-v7gnE (patch panel).
+- Second cover (pl6My-v7gnE) had a NorthC data-centre logo top right; cropped cover.jpg to (0,330)-(1180,1067) and resized to 1600x999 to remove it (Unsplash License allows modification). imageAlt rewritten from the actual image.
 - Links out: SSRF parent, workload identity, NetworkPolicy default-deny, hub (vulnerability-prioritization-workflow), cve-problemtypes-cweid. Link in: SSRF explainer hardening section.
 
 ## Next-session candidates
