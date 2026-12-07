@@ -6,8 +6,8 @@ categories = ["cloud-security"]
 summary = "HttpPutResponseHopLimit sets the IP TTL of the IMDSv2 token response, so it decides which network namespaces on an EC2 instance can get a token. We reproduced the TTL behaviour on a Linux lab with real kernel forwarding and ran botocore 1.44.19 against it: with hop limit 1 and IMDSv1 still allowed, a containerised SDK waits one second and then quietly uses IMDSv1. Here is the mechanism, the test, every API field that sets the limit, and a decision table by workload."
 description = "IMDSv2 hop limit sets the token response TTL. At 1, containers get no token and botocore falls back to IMDSv1 after 1s; at 2, nested containers still fail."
 author = "Craig Leslie"
-imageAlt = "A large stack of shipping containers on a waterfront dock"
-imageCredit = "Photo by [Bob Brewer](https://unsplash.com/photos/zlMHJOdGCdE) on Unsplash"
+imageAlt = "Close-up of a network patch panel in a cabinet"
+imageCredit = "Photo by [Dimitri Karastelev](https://unsplash.com/photos/pl6My-v7gnE) on Unsplash"
 takeaways = [
   "HttpPutResponseHopLimit is the IP time-to-live of the response to PUT /latest/api/token. AWS sets it to 1 by default and accepts 1 to 64. Each routed hop on the instance, such as the bridge into a Docker or pod network namespace, uses one.",
   "In our Linux lab with real kernel forwarding, a token request succeeded from the host at hop limit 1, from a container only at 2 or more, and from a container inside a container only at 3. Plain IMDSv1 GETs worked everywhere because the hop limit only applies to the token response.",
