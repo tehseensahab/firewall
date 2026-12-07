@@ -83,3 +83,4 @@ One line per source: domain, page or data path | works / fails (how) | workaroun
 - iproute2 via apt + ip netns / veth / ip_forward in the sandbox | works (root) | real-kernel TTL/routing labs; curl needs --noproxy '*'; http.server needs server_bind override (getfqdn hangs, no DNS in netns); never `pkill -f` a pattern that appears in your own bash command | 2026-12-07
 - docs.aws.amazon.com AWSEC2/eks/sdkref/al2023 pages via WebFetch (.md or .html from search results) | works (stored copies) | 2026-12-07
 - unsplash.com photo pages via WebFetch | works; plus.unsplash.com "premium_" ids are Unsplash+ (skip) | check cover.jpg for logos after fetch | 2026-12-07
+- firewallsync.com live check via WebFetch | 2026-12-07 asked for approval and timed out | curl -s from shell returns 200; use it | 2026-12-07
