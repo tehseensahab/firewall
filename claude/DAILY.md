@@ -1,6 +1,9 @@
 # DAILY.md — owner overrides for the scheduled run
 
-Where this file conflicts with the scheduled prompt, this file wins.
+Where this file conflicts with the scheduled prompt, this file wins, except on cadence, article count and quality gates, where the scheduled prompt wins.
+
+## Cadence (owner decision 2026-12-04)
+- 3 runs/week (Mon/Wed/Fri), 1 article per run. If no topic passes the quality gates, refresh an existing post instead.
 
 ## Hacking-news trial: runs dated 2026-11-08 to 2026-11-22 (15 runs)
 
