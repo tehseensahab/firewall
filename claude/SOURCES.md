@@ -78,3 +78,8 @@ One line per source: domain, page or data path | works / fails (how) | workaroun
 - github.com/google/osv-scanner: blobless clone + git checkout of whole dirs times out; use git clone --depth 1 --filter=blob:limit=200k --sparse + sparse-checkout set --no-cone of needed dirs, then git fetch --depth 1 origin tag <tag> and git show <tag>:<path> | works | 2026-12-04
 - raw.githubusercontent.com/go-git/go-git/<tag>/submodule.go | works | go-git source for submodule status semantics | 2026-12-04
 - Shell gotcha: `cd $S && (...) &` backgrounds the cd too; later commands in the same call run in the repo dir (stray kev.json/epss clone landed in the repo once). Use absolute paths for every output file | 2026-12-04
+- Hugo 0.171.1 (latest, git ls-remote tags) | fails on this theme: ".Site.Data was removed" | install hugo_extended_0.152.2 tarball from github.com releases | 2026-12-07
+- pip install botocore (1.44.19) + data/ec2/2016-11-15/service-2.json | works | EC2 API field docs/enums/ranges offline; IMDS client in botocore/utils.py | 2026-12-07
+- iproute2 via apt + ip netns / veth / ip_forward in the sandbox | works (root) | real-kernel TTL/routing labs; curl needs --noproxy '*'; http.server needs server_bind override (getfqdn hangs, no DNS in netns); never `pkill -f` a pattern that appears in your own bash command | 2026-12-07
+- docs.aws.amazon.com AWSEC2/eks/sdkref/al2023 pages via WebFetch (.md or .html from search results) | works (stored copies) | 2026-12-07
+- unsplash.com photo pages via WebFetch | works; plus.unsplash.com "premium_" ids are Unsplash+ (skip) | check cover.jpg for logos after fetch | 2026-12-07
