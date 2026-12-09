@@ -6,7 +6,7 @@ categories = ["appsec"]
 summary = "We ran 31 crafted URLs through urllib.parse.urlsplit and recorded the host that requests, httpx and urlopen actually tried to resolve. Backslashes split them: urlsplit sees example.com, requests connects to 169.254.169.254. Here is the full table and a parse-once fetch pattern that rejects every disagreement."
 description = "Python URL parsing SSRF: urlsplit and requests read http://169.254.169.254\\@example.com as different hosts. 31-URL differential test, fixes and safe code."
 author = "John Marshall"
-imageAlt = "Two white road signs on one post, the upper arrow pointing left and the lower arrow pointing right, in front of tangled overhead cables and palm trees"
+imageAlt = "Two white road signs in Thai and English on one frame, the upper arrow pointing left to Haad Rin and the lower arrow pointing right to Ko Pha Ngan, in front of utility poles tangled with cables and palm trees"
 imageCredit = "Photo by [Iggy Love](https://unsplash.com/photos/ezO56IzCU-k) on Unsplash"
 takeaways = [
   "urllib.parse.urlsplit and the parser inside requests (urllib3.util.parse_url) disagree on backslashes. For http://169.254.169.254\\@example.com/ urlsplit returns the hostname example.com, while requests 2.34.2 connects to 169.254.169.254.",
