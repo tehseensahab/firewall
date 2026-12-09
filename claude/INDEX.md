@@ -197,3 +197,4 @@ osv-git-ranges-commit-hashes-fixed-vs-limit-events | OSV GIT Ranges: Commit Hash
 pysec-vs-ghsa-vs-cve-dedupe-pip-audit-before-kev-epss | PYSEC vs GHSA vs CVE: Dedupe pip-audit Before KEV and EPSS | 2026-12-04 | ["security-operations"] | pysec vs ghsa
 osv-scanner-git-submodules-include-git-root-commit-scanning | OSV-Scanner Git Submodules: What --include-git-root Changes | 2026-12-04 | ["appsec"] | osv-scanner submodules
 imdsv2-hop-limit-containers-httpputresponsehoplimit-sdk-fallback | IMDSv2 Hop Limit: 1 vs 2 for Containers, SDK Fallback Tested | 2026-12-07 | ["cloud-security"] | imdsv2 hop limit
+python-url-parsing-ssrf-urlsplit-vs-requests-vs-httpx | Python URL Parsing SSRF: urlsplit vs requests vs httpx | 2026-12-09 | ["appsec"] | python url parsing ssrf
