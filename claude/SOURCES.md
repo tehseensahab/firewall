@@ -90,3 +90,10 @@ One line per source: domain, page or data path | works / fails (how) | workaroun
 - docs.python.org/3/library/urllib.parse.html, url.spec.whatwg.org (use offset 100000 for parser states), rfc-editor.org/rfc/rfc3986 (offset 100000 for sec 7), bugs.python.org/issue<n> | WebFetch after WebSearch works | 2026-12-09
 - www.python.org/pipermail/... | 302 to mail.python.org (not followed) | use bugs.python.org pages instead | 2026-12-09
 - Node 22 at /opt/node22/bin/node | works | WHATWG URL reference parser (new URL()) | 2026-12-09
+## Learned 2026-12-11
+- cvelistV5 release asset naming: tag cve_<D>_0000Z holds <D>_all_CVEs_at_midnight.zip.zip (same date D, not D-1); probe with curl -sIL first | works 697 MB, census 25 s | 2026-12-11
+- cveawg.mitre.org (CVE Services API /api/cve, /api/cve-id) from shell | fails: proxy 403 CONNECT | read github.com/CVEProject/cve-services source (git clone --depth 1) and label live behaviour untested | 2026-12-11
+- git clone --depth 1 CVEProject/cve-services, RedHatProductSecurity/cvelib | works | ID states, redaction, error strings, state-transition docstrings | 2026-12-11
+- github/advisory-database sparse clone incl. advisories/unreviewed | works but 4m39s (423k files); sparse-checkout github-reviewed only if unreviewed not needed | 2026-12-11
+- cve.org Resources PDFs (CNA_Rules_v4.2.1.pdf, RBP-CVE-IDs-Policy.pdf) via WebSearch+WebFetch | works; quotes >125 chars come back split | 2026-12-11
+- nvd.nist.gov/vuln/vulnerability-status and /general/FAQ-Sections/CVE-FAQs via WebFetch | fails: returns empty JS shell | 2026-12-11
