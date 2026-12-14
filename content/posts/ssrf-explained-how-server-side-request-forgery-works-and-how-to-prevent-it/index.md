@@ -152,7 +152,7 @@ Three design choices are worth noting:
 - **It validates what the resolver returns, not the string.** Decimal and hexadecimal notations are normalized by resolution before the check runs, which closes the alternate-notation gap without a list of patterns.
 - **It rejects if any returned address is non-public**, not only the first.
 
-What it does not do is equally important. It does not close the DNS rebinding gap on its own: if you call `vet_url()` and then hand the original hostname to an HTTP client, the client resolves again. To close that gap, connect to one of the returned IP addresses while still sending the original hostname for TLS verification and the `Host` header, or route outbound fetches through a proxy that enforces the same address rules at connection time. When you make the request, turn off redirect following, for example `allow_redirects=False` in the Python `requests` library.
+What it does not do is equally important. It does not close the DNS rebinding gap on its own: if you call `vet_url()` and then hand the original hostname to an HTTP client, the client resolves again. To close that gap, connect to one of the returned IP addresses while still sending the original hostname for TLS verification and the `Host` header, or route outbound fetches through a proxy that enforces the same address rules at connection time. When you make the request, turn off redirect following, for example `allow_redirects=False` in the Python `requests` library. We tested both options against a live rebinding DNS server in [DNS rebinding SSRF in Python](/posts/dns-rebinding-ssrf-python-pin-ip-requests-httpx/), including how proxy environment variables undo the check.
 
 ### Network-layer controls
 
