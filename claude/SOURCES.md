@@ -97,3 +97,10 @@ One line per source: domain, page or data path | works / fails (how) | workaroun
 - github/advisory-database sparse clone incl. advisories/unreviewed | works but 4m39s (423k files); sparse-checkout github-reviewed only if unreviewed not needed | 2026-12-11
 - cve.org Resources PDFs (CNA_Rules_v4.2.1.pdf, RBP-CVE-IDs-Policy.pdf) via WebSearch+WebFetch | works; quotes >125 chars come back split | 2026-12-11
 - nvd.nist.gov/vuln/vulnerability-status and /general/FAQ-Sections/CVE-FAQs via WebFetch | fails: returns empty JS shell | 2026-12-11
+## Learned 2026-12-14
+- ip netns + /etc/netns/<ns>/resolv.conf + dnslib DNS on 127.0.0.53:53 | works (root) | real glibc resolver lab for DNS rebinding; `ip link add type dummy` fails (Unknown device type): bind extra IPs on the netns lo | 2026-12-14
+- raw.githubusercontent.com/{stripe/smokescreen/master/README.md,JordanMilne/Advocate/master/README.rst} | works | primary quotes for egress proxy / connect-time guard | 2026-12-14
+- requests.readthedocs.io/en/latest/user/quickstart/ and docs.python-requests.org/en/latest/user/advanced/ via WebSearch+WebFetch | works (stored copies) | redirects/proxies text; trust_env not on the page: cite sessions.py | 2026-12-14
+- sources.debian.org/src/... via WebFetch | fails: bot-check interstitial | read installed package source in a venv instead | 2026-12-14
+- github.com/encode/httpx/blob/master/docs/advanced/extensions.md via WebFetch | works (paraphrase only; quote came back partial) | 2026-12-14
+- Hugo 0.152.2 tarball from github.com releases | works | 2026-12-14

@@ -6,7 +6,7 @@ categories = ["appsec"]
 summary = "We ran a real DNS rebinding server with TTL 0 against Python HTTP clients. Check-then-fetch with requests reached the fake metadata service on every alternate attempt. Pinning the IP fixed that, until a proxy variable or a redirect was involved. Here are the results and a connect-time guard that held in every test."
 description = "DNS rebinding SSRF in Python: requests re-resolves after your check. Lab results for requests 2.34 and httpx 0.29, plus a connect-time guard that blocks it."
 author = "John Marshall"
-imageAlt = "Black-and-white close-up of an old telephone switchboard: rows of numbered jack sockets behind a tangle of worn, fabric-covered patch cords hanging loose in front of the panel"
+imageAlt = "Black-and-white close-up of an old wooden telephone switchboard: two panels of numbered jack sockets, with worn fabric-covered patch cords rising from below and plugged into scattered jacks, one cord frayed"
 imageCredit = "Photo by [Dave Meckler](https://unsplash.com/photos/RtciG_1RdhU) on Unsplash"
 takeaways = [
   "Check-then-fetch does not survive DNS rebinding. With a lab DNS server alternating a public address and 169.254.169.254 at TTL 0, a validator that resolved the name and then called requests.get(url) reached the fake metadata service on every request where the second lookup returned the internal address.",
