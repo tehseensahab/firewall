@@ -37,7 +37,7 @@
     </section>
     {{ end }}
     {{ with .GetTerms "tags" }}
-    <p class="tag-row">{{ range . }}<a class="tag-chip small" href="{{ .RelPermalink }}">{{ .LinkTitle }}</a>{{ end }}</p>
+    <p class="tag-row">{{ range . }}{{ if gt (len .Pages) 1 }}<a class="tag-chip small" href="{{ .RelPermalink }}">{{ .LinkTitle }}</a>{{ else }}<span class="tag-chip small">{{ .LinkTitle }}</span>{{ end }}{{ end }}</p>
     {{ end }}
   </div>
   <div class="wrap">{{ partial "related.html" . }}</div>

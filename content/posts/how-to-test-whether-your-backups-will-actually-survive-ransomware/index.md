@@ -1,5 +1,6 @@
 +++
 title = "How to Test Whether Your Backups Will Actually Survive Ransomware"
+seoTitle = "How to Test Whether Backups Will Survive Ransomware"
 date = 2026-11-28T09:00:00Z
 tags = ["incident response", "process"]
 categories = ["security-operations"]

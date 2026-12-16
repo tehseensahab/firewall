@@ -1,5 +1,6 @@
 +++
 title = "Cosign Container Image Signing: Keyless Signing in CI and Why Verification Must Pin an Identity"
+seoTitle = "Cosign Keyless Image Signing in CI: Pin the Identity"
 date = 2026-10-13T06:06:00Z
 tags = ["supply chain", "appsec"]
 categories = ["appsec"]

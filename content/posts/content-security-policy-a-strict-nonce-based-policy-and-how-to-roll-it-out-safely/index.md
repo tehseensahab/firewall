@@ -1,5 +1,6 @@
 +++
 title = "Content Security Policy: A Strict Nonce-Based Policy and How to Roll It Out Safely"
+seoTitle = "Content Security Policy: Roll Out a Strict Nonce-Based CSP"
 date = 2026-10-10T06:05:00Z
 tags = ["appsec", "api-security"]
 categories = ["appsec"]

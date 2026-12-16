@@ -1,5 +1,6 @@
 +++
 title = "The 2026 Security Hardening Checklist for a Small Engineering Team"
+seoTitle = "2026 Security Hardening Checklist for Small Teams"
 date = 2026-12-03T09:00:00Z
 tags = ["process", "appsec"]
 categories = ["security-operations"]

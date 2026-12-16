@@ -1,5 +1,6 @@
 +++
 title = "Prompt Injection Explained: How Attackers Manipulate AI Applications"
+seoTitle = "Prompt Injection Explained: How Attackers Manipulate AI"
 date = 2026-11-07T09:00:00Z
 tags = ["ai security"]
 categories = ["ai-security"]

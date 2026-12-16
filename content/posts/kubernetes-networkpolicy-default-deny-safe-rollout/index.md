@@ -227,7 +227,7 @@ These steps are our recommendations, not part of the Kubernetes documentation.
 
 Changing policies under live traffic has one more caveat: the documentation says whether a change affects existing connections is implementation-defined.
 
-NetworkPolicy pairs naturally with the admission controls we have covered. [Pod Security Admission](/posts/kubernetes-pod-security-admission-namespace-labels-modes-and-a-safe-rollout-from-warn-to-enforce/) is also driven by namespace labels, and a [ValidatingAdmissionPolicy](/posts/kubernetes-validatingadmissionpolicy-cel-rules-for-registry-allowlists-and-memory-limits-with-a-warn-first-rollout/) can require that every new namespace gets a default-deny policy through your deployment tooling.
+NetworkPolicy pairs naturally with the admission controls we have covered. [Pod Security Admission](/posts/kubernetes-pod-security-admission-namespace-labels-modes-and-a-safe-rollout-from-warn-to-enforce/) is also driven by namespace labels, and a [ValidatingAdmissionPolicy](/posts/kubernetes-validatingadmissionpolicy-cel-rules-rollout/) can require that every new namespace gets a default-deny policy through your deployment tooling.
 
 ## Limits of this article
 

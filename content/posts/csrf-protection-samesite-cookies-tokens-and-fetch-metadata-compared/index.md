@@ -1,5 +1,6 @@
 +++
 title = "CSRF Protection: SameSite Cookies, Tokens and Fetch Metadata Compared"
+seoTitle = "CSRF Protection: SameSite, Tokens and Fetch Metadata"
 date = 2026-10-07T08:35:00Z
 tags = ["appsec", "authentication"]
 categories = ["appsec"]

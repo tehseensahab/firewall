@@ -1,5 +1,6 @@
 +++
 title = "Encryption at Rest vs Encryption in Transit: What Each Actually Protects Against"
+seoTitle = "Encryption at Rest vs in Transit: What Each Protects"
 date = 2026-10-04T09:00:00Z
 tags = ["fundamentals", "privacy"]
 categories = ["fundamentals"]

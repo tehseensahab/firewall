@@ -1,5 +1,6 @@
 +++
 title = "JWT Security: 9 Mistakes That Can Turn Tokens Into an Attack Path"
+seoTitle = "JWT Security: 9 Mistakes That Open an Attack Path"
 date = 2026-10-17T09:00:00Z
 tags = ["api security", "authentication"]
 categories = ["appsec"]

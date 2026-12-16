@@ -1,5 +1,6 @@
 +++
 title = "What GDPR Actually Requires: A Plain-English Breakdown for Engineering Teams"
+seoTitle = "What GDPR Actually Requires: A Guide for Engineering Teams"
 date = 2026-10-05T09:00:00Z
 tags = ["privacy", "compliance"]
 categories = ["privacy-risk"]

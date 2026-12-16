@@ -5,6 +5,13 @@ Where this file conflicts with the scheduled prompt, this file wins, except on c
 ## Cadence (owner decision 2026-12-15)
 - 1 run/week (Wed), 1 article per run; topics chosen with Ubersuggest volume + trend. If no topic passes the quality gates, refresh an existing post instead.
 
+## SEO audit rules (2026-12-16, every new post)
+- `title` is the H1. If it is over 60 characters, also set `seoTitle` (60 max, no site name); it becomes the <title> tag. Under 60, the template adds " · FirewallSync" only when it fits.
+- Slug: 60 characters or fewer, keyword first.
+- Reuse existing tags. A tag used by one post gets no link, and tag pages are noindex and kept out of the sitemap.
+- Do not remove the `email_off` comments in baseof.html or `keepComments` in hugo.toml: without them Cloudflare turns purls and `module@version` strings into "[email protected]".
+- Example URLs on our own domain go in backticks so they don't become broken links.
+
 ## Hacking-news trial: runs dated 2026-11-08 to 2026-11-22 (15 runs)
 
 Owner decision 2026-11-07: test whether recent hacking news brings traffic. Outside these dates, ignore this section and follow the normal prompt.

@@ -1,5 +1,6 @@
 +++
 title = "Cloud IAM vs Network Security: Why Identity Has Become the New Perimeter"
+seoTitle = "Cloud IAM vs Network Security: Identity as the Perimeter"
 date = 2026-11-03T09:00:00Z
 tags = ["iam", "cloud security"]
 categories = ["cloud-security"]

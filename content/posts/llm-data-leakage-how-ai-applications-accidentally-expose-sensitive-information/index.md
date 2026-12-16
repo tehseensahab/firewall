@@ -1,5 +1,6 @@
 +++
 title = "LLM Data Leakage: How AI Applications Accidentally Expose Sensitive Information"
+seoTitle = "LLM Data Leakage: How AI Apps Expose Sensitive Information"
 date = 2026-11-10T09:00:00Z
 tags = ["ai security"]
 categories = ["ai-security"]

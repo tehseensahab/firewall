@@ -1,5 +1,6 @@
 +++
 title = "How to Build an Incident Response Playbook for a Credential Leak"
+seoTitle = "Incident Response Playbook for a Credential Leak"
 date = 2026-12-02T09:00:00Z
 tags = ["incident response", "secrets management"]
 categories = ["security-operations"]

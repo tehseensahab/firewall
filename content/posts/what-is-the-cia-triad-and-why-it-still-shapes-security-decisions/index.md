@@ -1,5 +1,6 @@
 +++
 title = "What Is the CIA Triad, and Why It Still Shapes Security Decisions"
+seoTitle = "What Is the CIA Triad, and Why Does It Still Matter?"
 date = 2026-10-01T09:00:00Z
 tags = ["fundamentals"]
 categories = ["fundamentals"]

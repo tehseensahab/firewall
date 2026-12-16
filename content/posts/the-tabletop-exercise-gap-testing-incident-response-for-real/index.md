@@ -1,5 +1,6 @@
 +++
 title = "The Tabletop Exercise Gap: Testing Incident Response for Real"
+seoTitle = "The Tabletop Exercise Gap: Testing Incident Response"
 date = 2026-09-27T09:00:00Z
 tags = ["incident response", "process"]
 categories = ["security-operations"]

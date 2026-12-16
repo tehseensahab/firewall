@@ -1,5 +1,6 @@
 +++
 title = "SSRF Explained: How Server-Side Request Forgery Works and How to Prevent It"
+seoTitle = "SSRF Explained: How It Works and How to Prevent It"
 date = 2026-10-03T08:05:00Z
 tags = ["appsec", "api security", "cloud security"]
 categories = ["appsec"]

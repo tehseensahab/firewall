@@ -1,5 +1,6 @@
 +++
 title = "CISA BOD 26-04 Explained: KEV Deadlines, Forensic Triage and What Private Teams Can Borrow"
+seoTitle = "CISA BOD 26-04 Explained: KEV Deadlines and Forensic Triage"
 date = 2026-10-12T06:15:00Z
 lastmod = 2026-10-12T09:22:00Z
 tags = ["vulnerability management", "process"]

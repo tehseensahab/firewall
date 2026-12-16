@@ -1,5 +1,6 @@
 +++
 title = "The Most Common API Security Misconfigurations and How to Fix Them"
+seoTitle = "Common API Security Misconfigurations and How to Fix Them"
 date = 2026-10-13T09:00:00Z
 tags = ["api security", "appsec"]
 categories = ["appsec"]

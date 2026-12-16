@@ -1,5 +1,6 @@
 +++
 title = "HTTP Security Headers Beyond CSP: HSTS, nosniff, Referrer-Policy and Permissions-Policy Explained"
+seoTitle = "HTTP Security Headers: HSTS, nosniff and Referrer-Policy"
 date = 2026-10-11T06:00:00Z
 tags = ["appsec"]
 categories = ["appsec"]

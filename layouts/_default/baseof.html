@@ -14,7 +14,10 @@
   <a class="skip-link" href="#main">Skip to content</a>
   {{ partial "header.html" . }}
   <main id="main">
+    {{- /* Stops Cloudflare rewriting "@" strings (emails, purls, module@version) to "[email protected]". Needs keepComments in hugo.toml. */ -}}
+    {{ "<!--email_off-->" | safeHTML }}
     {{ block "main" . }}{{ end }}
+    {{ "<!--/email_off-->" | safeHTML }}
   </main>
   {{ partial "footer.html" . }}
   <script>

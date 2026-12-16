@@ -1,5 +1,6 @@
 +++
 title = "How to Offboard SaaS Applications Without Leaving Credentials Behind"
+seoTitle = "How to Offboard SaaS Apps Without Leaving Credentials"
 date = 2026-11-26T09:00:00Z
 tags = ["third-party risk", "secrets management"]
 categories = ["privacy-risk"]

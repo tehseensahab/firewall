@@ -1,5 +1,6 @@
 +++
 title = "SLSA Build Levels and Provenance Attestations: What They Prove and What They Don't"
+seoTitle = "SLSA Build Levels and Provenance: What They Prove"
 date = 2026-10-12T06:10:00Z
 tags = ["supply chain", "appsec"]
 categories = ["appsec"]

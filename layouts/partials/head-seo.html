@@ -4,7 +4,7 @@
 {{- $isArticle := and (eq .Type "posts") .IsPage -}}
 {{- $image := absURL site.Params.ogDefault -}}
 {{- if $isArticle }}{{ with (partial "cover.html" .) }}{{ if .has }}{{ $image = .og.Permalink }}{{ end }}{{ end }}{{ end -}}
-<title>{{ if .IsHome }}{{ site.Title }} — {{ site.Params.tagline }}{{ else }}{{ .Title }} · {{ site.Title }}{{ end }}</title>
+<title>{{ if .IsHome }}{{ site.Title }} — {{ site.Params.tagline }}{{ else }}{{ with .Params.seoTitle }}{{ . }}{{ else }}{{ $full := printf "%s · %s" .Title site.Title }}{{ if gt (strings.RuneCount $full) 60 }}{{ .Title }}{{ else }}{{ $full }}{{ end }}{{ end }}{{ end }}</title>
 <meta name="description" content="{{ $desc }}">
 <link rel="canonical" href="{{ .Permalink }}">
 {{ if eq .Kind "404" }}<meta name="robots" content="noindex">{{ else if hasPrefix .RelPermalink "/tags/" }}<meta name="robots" content="noindex, follow">{{ else }}<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">{{ end }}

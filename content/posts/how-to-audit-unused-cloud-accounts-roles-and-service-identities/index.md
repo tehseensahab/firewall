@@ -1,5 +1,6 @@
 +++
 title = "How to Audit Unused Cloud Accounts, Roles, and Service Identities"
+seoTitle = "How to Audit Unused Cloud Accounts, Roles and Identities"
 date = 2026-11-04T09:00:00Z
 tags = ["iam", "cloud security"]
 categories = ["cloud-security"]

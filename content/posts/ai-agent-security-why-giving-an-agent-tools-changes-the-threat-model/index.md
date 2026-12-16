@@ -1,5 +1,6 @@
 +++
 title = "AI Agent Security: Why Giving an Agent Tools Changes the Threat Model"
+seoTitle = "AI Agent Security: How Tools Change the Threat Model"
 date = 2026-11-11T09:00:00Z
 tags = ["ai security"]
 categories = ["ai-security"]

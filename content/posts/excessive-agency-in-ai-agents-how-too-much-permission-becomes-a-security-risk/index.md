@@ -1,5 +1,6 @@
 +++
 title = "Excessive Agency in AI Agents: How Too Much Permission Becomes a Security Risk"
+seoTitle = "Excessive Agency in AI Agents: When Permissions Become Risk"
 date = 2026-11-12T09:00:00Z
 tags = ["ai security"]
 categories = ["ai-security"]

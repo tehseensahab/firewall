@@ -1,5 +1,6 @@
 +++
 title = "Kubernetes ValidatingAdmissionPolicy: CEL Rules for Registry Allowlists and Memory Limits, with a Warn-First Rollout"
+seoTitle = "Kubernetes ValidatingAdmissionPolicy: CEL Rules and Rollout"
 date = 2026-10-17T06:05:00Z
 tags = ["cloud security", "process"]
 categories = ["cloud-security"]

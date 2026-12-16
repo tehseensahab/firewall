@@ -1,5 +1,6 @@
 +++
 title = "AWS IAM Least Privilege: A Practical Guide to Finding Excess Permissions"
+seoTitle = "AWS IAM Least Privilege: How to Find Excess Permissions"
 date = 2026-10-09T05:00:00Z
 tags = ["iam", "cloud security"]
 categories = ["cloud-security"]

@@ -2,6 +2,7 @@
 <div class="wrap page-head">
   <h1>{{ .Title }}</h1>
   <p class="lead">{{ .Description | default (printf "Browse articles by %s." .Data.Singular) }}</p>
+  {{ with .Content }}<div class="post-body">{{ . }}</div>{{ end }}
 </div>
 <section class="section wrap">
   {{- if eq .Data.Plural "categories" }}
@@ -10,7 +11,9 @@
   {{- end }}
   <div class="tag-cloud">
     {{- range site.Taxonomies.tags.ByCount }}
+    {{- if gt .Count 1 }}
     <a class="tag-chip" href="{{ .Page.RelPermalink }}">{{ .Page.LinkTitle }} <span class="tag-count">{{ .Count }}</span></a>
+    {{- end }}
     {{- end }}
   </div>
 </section>

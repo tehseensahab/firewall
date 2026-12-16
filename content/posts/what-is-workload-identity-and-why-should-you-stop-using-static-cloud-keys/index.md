@@ -1,5 +1,6 @@
 +++
 title = "What Is Workload Identity and Why Should You Stop Using Static Cloud Keys?"
+seoTitle = "What Is Workload Identity? Replacing Static Cloud Keys"
 date = 2026-11-06T09:00:00Z
 tags = ["iam", "cloud security"]
 categories = ["cloud-security"]

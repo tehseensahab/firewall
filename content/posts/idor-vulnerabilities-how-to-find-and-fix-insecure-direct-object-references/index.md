@@ -1,5 +1,6 @@
 +++
 title = "IDOR Vulnerabilities: How to Find and Fix Insecure Direct Object References"
+seoTitle = "IDOR Vulnerabilities: How to Find and Fix Them"
 date = 2026-10-16T09:00:00Z
 tags = ["appsec", "api security"]
 categories = ["appsec"]

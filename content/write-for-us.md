@@ -1,5 +1,6 @@
 +++
 title = "Write for Us"
+seoTitle = "Write for Us: Cybersecurity Guest Posts | FirewallSync"
 description = "Pitch FirewallSync: practical, sourced security writing from engineers and practitioners on AppSec, identity, cloud, security operations and AI security. What we publish and how to pitch."
 +++
 

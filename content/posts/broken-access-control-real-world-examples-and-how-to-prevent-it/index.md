@@ -1,5 +1,6 @@
 +++
 title = "Broken Access Control: Real-World Examples and How to Prevent It"
+seoTitle = "Broken Access Control: Examples and How to Prevent It"
 date = 2026-10-15T09:00:00Z
 tags = ["appsec", "process"]
 categories = ["appsec"]

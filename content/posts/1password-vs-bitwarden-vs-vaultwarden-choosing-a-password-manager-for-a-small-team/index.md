@@ -1,5 +1,6 @@
 +++
 title = "1Password vs Bitwarden vs Vaultwarden: Choosing a Password Manager for a Small Team"
+seoTitle = "1Password vs Bitwarden vs Vaultwarden for Small Teams"
 date = 2026-10-08T09:00:00Z
 tags = ["tools"]
 categories = ["identity-access"]

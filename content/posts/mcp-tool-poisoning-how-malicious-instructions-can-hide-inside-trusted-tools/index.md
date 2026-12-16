@@ -1,5 +1,6 @@
 +++
 title = "MCP Tool Poisoning: How Malicious Instructions Can Hide Inside Trusted Tools"
+seoTitle = "MCP Tool Poisoning: Malicious Instructions in Trusted Tools"
 date = 2026-11-14T09:00:00Z
 tags = ["ai security"]
 categories = ["ai-security"]

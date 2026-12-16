@@ -1,5 +1,6 @@
 +++
 title = "Dependency Confusion: How Package Managers Can Become an Attack Path"
+seoTitle = "Dependency Confusion: How Package Managers Get Attacked"
 date = 2026-10-31T09:00:00Z
 tags = ["supply chain", "appsec"]
 categories = ["appsec"]

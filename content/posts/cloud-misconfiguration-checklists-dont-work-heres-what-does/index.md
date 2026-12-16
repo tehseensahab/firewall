@@ -1,5 +1,6 @@
 +++
 title = "Cloud Misconfiguration Checklists Don't Work — Here's What Does"
+seoTitle = "Cloud Misconfiguration Checklists Don't Work. What Does?"
 date = 2026-10-03T09:00:00Z
 tags = ["cloud security", "appsec"]
 categories = ["cloud-security"]

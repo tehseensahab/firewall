@@ -1,2 +1,6 @@
 /posts/how-to-secure-webhooks-against-replay-attacks-and-forged-requests/ /posts/webhook-security-hmac-signatures-timestamps-and-replay-protection/ 301
 /posts/how-to-secure-webhooks-against-replay-attacks-and-forged-requests /posts/webhook-security-hmac-signatures-timestamps-and-replay-protection/ 301
+/posts/kubernetes-mutatingadmissionpolicy-cel-mutations-apply-configuration-or-json-patch-and-when-a-webhook-is-still-needed/ /posts/kubernetes-mutatingadmissionpolicy-cel-vs-webhooks/ 301
+/posts/kubernetes-mutatingadmissionpolicy-cel-mutations-apply-configuration-or-json-patch-and-when-a-webhook-is-still-needed /posts/kubernetes-mutatingadmissionpolicy-cel-vs-webhooks/ 301
+/posts/kubernetes-validatingadmissionpolicy-cel-rules-for-registry-allowlists-and-memory-limits-with-a-warn-first-rollout/ /posts/kubernetes-validatingadmissionpolicy-cel-rules-rollout/ 301
+/posts/kubernetes-validatingadmissionpolicy-cel-rules-for-registry-allowlists-and-memory-limits-with-a-warn-first-rollout /posts/kubernetes-validatingadmissionpolicy-cel-rules-rollout/ 301

@@ -1,5 +1,6 @@
 +++
 title = "Privacy"
+seoTitle = "Privacy: What Data We Collect and Why | FirewallSync"
 description = "What information FirewallSync collects when you visit the site, and what we do with it."
 +++
 

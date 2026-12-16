@@ -1,5 +1,6 @@
 +++
 title = "VEX Explained: What a \"Not Affected\" Statement Means and How to Read One"
+seoTitle = 'VEX Explained: What a "Not Affected" Statement Means'
 date = 2026-10-13T06:05:00Z
 lastmod = 2026-10-13T08:05:00Z
 tags = ["supply chain", "vulnerability management"]

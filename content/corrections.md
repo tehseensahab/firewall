@@ -1,5 +1,6 @@
 +++
 title = "Corrections"
+seoTitle = "Corrections Policy and Public Log | FirewallSync"
 description = "How FirewallSync corrects errors, and a public log of significant corrections to published articles."
 +++
 

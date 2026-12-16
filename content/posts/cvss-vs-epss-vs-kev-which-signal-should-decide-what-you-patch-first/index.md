@@ -1,5 +1,6 @@
 +++
 title = "CVSS vs EPSS vs KEV: Which Signal Should Decide What You Patch First?"
+seoTitle = "CVSS vs EPSS vs KEV: Which Decides What You Patch First?"
 date = 2026-10-07T08:30:00Z
 tags = ["vulnerability management", "process"]
 categories = ["security-operations"]

@@ -10,3 +10,15 @@ FirewallSync accepts a limited number of guest contributions from writers and ag
 **What we don't accept:** gambling, adult, or unrelated affiliate content; guest posts with more than one promotional link; anything that reads like a press release.
 
 To inquire about a placement, email **contact@tehseenarbab.com** with your site, the proposed topic, and a writing sample.
+
+## How paid placements are labeled
+
+Any article placed in exchange for payment is sponsored content. It carries a sponsored label at the top, before the article begins, whoever wrote it. Payment does not buy coverage in our own articles, a better position in a comparison, or the right to review or change an article before it is published. The full rules are in our [editorial policy](/editorial-policy/).
+
+## Who reads FirewallSync
+
+We write for software engineers, application and cloud security engineers, security analysts, engineering managers and technical founders. Topics that fit best are [AppSec and APIs](/categories/appsec/), [identity and access](/categories/identity-access/), [cloud security](/categories/cloud-security/), [security operations](/categories/security-operations/) and [AI security](/categories/ai-security/).
+
+## Not promoting anything?
+
+Editorial guest articles are free to publish and are chosen on merit. See [Write for Us](/write-for-us/) for what makes a good pitch.

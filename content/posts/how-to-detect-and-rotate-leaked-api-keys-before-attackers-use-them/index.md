@@ -1,5 +1,6 @@
 +++
 title = "How to Detect and Rotate Leaked API Keys Before Attackers Use Them"
+seoTitle = "How to Detect and Rotate Leaked API Keys"
 date = 2026-10-05T09:00:00Z
 tags = ["api security", "secrets management"]
 categories = ["appsec"]

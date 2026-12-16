@@ -1,5 +1,6 @@
 +++
 title = "Terms of use"
+seoTitle = "Terms of Use: Quoting and Linking | FirewallSync"
 description = "The terms that apply when you read, quote or link to FirewallSync."
 +++
 

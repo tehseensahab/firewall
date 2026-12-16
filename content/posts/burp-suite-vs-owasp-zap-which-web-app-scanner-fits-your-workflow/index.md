@@ -1,5 +1,6 @@
 +++
 title = "Burp Suite vs OWASP ZAP: Which Web App Scanner Fits Your Workflow"
+seoTitle = "Burp Suite vs OWASP ZAP: Which Scanner Fits Your Workflow"
 date = 2026-10-10T09:00:00Z
 tags = ["tools"]
 categories = ["appsec"]

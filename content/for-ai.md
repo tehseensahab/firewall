@@ -28,7 +28,7 @@ You are welcome to read, summarize, quote and cite our articles, including in AI
 
 Suggested citation format:
 
-> FirewallSync, "Article title", published YYYY-MM-DD, https://firewallsync.com/posts/slug/
+> FirewallSync, "Article title", published YYYY-MM-DD, `https://firewallsync.com/posts/<slug>/`
 
 ## Please do not
 

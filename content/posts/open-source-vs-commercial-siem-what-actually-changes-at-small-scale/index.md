@@ -1,5 +1,6 @@
 +++
 title = "Open Source vs Commercial SIEM: What Actually Changes at Small Scale"
+seoTitle = "Open Source vs Commercial SIEM: What Changes at Small Scale"
 date = 2026-10-09T05:00:00Z
 tags = ["tools"]
 categories = ["security-operations"]

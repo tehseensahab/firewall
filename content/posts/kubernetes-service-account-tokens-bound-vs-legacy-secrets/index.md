@@ -203,7 +203,7 @@ kubectl -n <namespace> delete secret <token-secret-name>
 
 If a caller you missed fails afterwards, you will see it in your audit logs and can issue a short-lived replacement. That is a better failure than an unexpired credential nobody owns.
 
-To keep new ones from appearing, decide who may create Secrets of this type. RBAC can't filter on a Secret's `type` field, so use an admission policy for that rule; our walkthrough of [ValidatingAdmissionPolicy with CEL](/posts/kubernetes-validatingadmissionpolicy-cel-rules-for-registry-allowlists-and-memory-limits-with-a-warn-first-rollout/) shows the warn-first rollout pattern. Expressions along the lines of `object.type != 'kubernetes.io/service-account-token'`, scoped to namespaces where nobody should create them, will do.
+To keep new ones from appearing, decide who may create Secrets of this type. RBAC can't filter on a Secret's `type` field, so use an admission policy for that rule; our walkthrough of [ValidatingAdmissionPolicy with CEL](/posts/kubernetes-validatingadmissionpolicy-cel-rules-rollout/) shows the warn-first rollout pattern. Expressions along the lines of `object.type != 'kubernetes.io/service-account-token'`, scoped to namespaces where nobody should create them, will do.
 
 ## Reduce what any token can do
 

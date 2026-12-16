@@ -144,3 +144,7 @@ copyright = "FirewallSync"
   baseName = "news-sitemap"
   isPlainText = true
   notAlternative = true
+
+# Keep HTML comments when minifying: Cloudflare reads <!--email_off--> (layouts/_default/baseof.html).
+[minify.tdewolff.html]
+  keepComments = true

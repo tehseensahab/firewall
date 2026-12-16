@@ -1,5 +1,6 @@
 +++
 title = "MCP Authentication and Authorization: What a Secure Deployment Should Check"
+seoTitle = "MCP Authentication and Authorization: What to Check"
 date = 2026-11-15T09:00:00Z
 tags = ["ai security", "authentication"]
 categories = ["ai-security"]

@@ -1,5 +1,6 @@
 +++
 title = "SaaS Security: How to Audit OAuth Apps Connected to Your Company"
+seoTitle = "SaaS Security: How to Audit Connected OAuth Apps"
 date = 2026-11-23T09:00:00Z
 tags = ["third-party risk", "iam"]
 categories = ["privacy-risk"]

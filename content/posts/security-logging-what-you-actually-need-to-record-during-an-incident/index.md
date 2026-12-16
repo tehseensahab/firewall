@@ -1,5 +1,6 @@
 +++
 title = "Security Logging: What You Actually Need to Record During an Incident"
+seoTitle = "Security Logging: What to Record During an Incident"
 date = 2026-12-01T09:00:00Z
 tags = ["incident response", "process"]
 categories = ["security-operations"]

@@ -1,5 +1,6 @@
 +++
 title = "Disclaimer"
+seoTitle = "Disclaimer: General Information Only | FirewallSync"
 description = "FirewallSync articles are general information, not professional security, legal or compliance advice."
 +++
 

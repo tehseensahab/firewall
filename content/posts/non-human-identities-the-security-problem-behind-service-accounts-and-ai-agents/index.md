@@ -1,5 +1,6 @@
 +++
 title = "Non-Human Identities: The Security Problem Behind Service Accounts and AI Agents"
+seoTitle = "Non-Human Identities: Service Account and AI Agent Risk"
 date = 2026-11-05T09:00:00Z
 tags = ["iam", "cloud security"]
 categories = ["identity-access"]

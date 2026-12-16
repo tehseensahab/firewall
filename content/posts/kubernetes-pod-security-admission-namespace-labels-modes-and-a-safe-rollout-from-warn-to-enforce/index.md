@@ -1,5 +1,6 @@
 +++
 title = "Kubernetes Pod Security Admission: Namespace Labels, Modes and a Safe Rollout from Warn to Enforce"
+seoTitle = "Kubernetes Pod Security Admission: Labels, Modes, Rollout"
 date = 2026-10-15T06:06:00Z
 tags = ["cloud security", "process"]
 categories = ["cloud-security"]

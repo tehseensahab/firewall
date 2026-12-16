@@ -1,5 +1,6 @@
 +++
 title = "Verify Signed Container Images in Kubernetes with Sigstore policy-controller: Keyless Policy and Safe Rollout"
+seoTitle = "Verify Signed Images in Kubernetes: Sigstore Policy Rollout"
 date = 2026-10-14T06:08:00Z
 tags = ["supply chain", "cloud security"]
 categories = ["cloud-security"]

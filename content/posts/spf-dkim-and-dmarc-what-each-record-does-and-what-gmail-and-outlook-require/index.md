@@ -1,5 +1,6 @@
 +++
 title = "SPF, DKIM and DMARC: What Each Record Does and What Gmail and Outlook Require"
+seoTitle = "SPF, DKIM and DMARC: What Gmail and Outlook Require"
 date = 2026-10-10T06:00:00Z
 tags = ["authentication", "compliance"]
 categories = ["security-operations"]

@@ -1,5 +1,6 @@
 +++
 title = "Zero Trust vs VPN: What Changes When You Move Remote Access to ZTNA?"
+seoTitle = "Zero Trust vs VPN: What Changes When You Move to ZTNA?"
 date = 2026-11-29T09:00:00Z
 tags = ["cloud security", "process"]
 categories = ["cloud-security"]

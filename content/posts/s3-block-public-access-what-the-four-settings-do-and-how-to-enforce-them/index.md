@@ -1,5 +1,6 @@
 +++
 title = "S3 Block Public Access: What the Four Settings Do and How to Enforce Them"
+seoTitle = "S3 Block Public Access: The Four Settings Explained"
 date = 2026-10-08T08:20:00Z
 tags = ["cloud-security", "iam"]
 categories = ["cloud-security"]

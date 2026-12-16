@@ -1,5 +1,6 @@
 +++
 title = "OAuth App Risk: How One Overprivileged Integration Can Expose Your Data"
+seoTitle = "OAuth App Risk: How One Integration Can Expose Your Data"
 date = 2026-11-24T09:00:00Z
 tags = ["third-party risk", "iam"]
 categories = ["privacy-risk"]

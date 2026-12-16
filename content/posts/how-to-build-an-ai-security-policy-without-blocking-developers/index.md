@@ -1,5 +1,6 @@
 +++
 title = "How to Build an AI Security Policy Without Blocking Developers"
+seoTitle = "How to Build an AI Security Policy That Developers Can Use"
 date = 2026-11-18T09:00:00Z
 tags = ["ai security", "process"]
 categories = ["ai-security"]

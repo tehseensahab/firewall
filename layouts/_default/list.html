@@ -1,11 +1,12 @@
 {{ define "main" }}
+{{ $pager := .Paginate .Pages.ByDate.Reverse }}
 <div class="wrap page-head">
   {{ with .Data.Singular }}<p class="eyebrow">{{ . | title }}</p>{{ end }}
   <h1>{{ .Title }}</h1>
   {{ with .Description }}<p class="lead">{{ . }}</p>{{ end }}
+  {{ if not $pager.HasPrev }}{{ with .Content }}<div class="post-body">{{ . }}</div>{{ end }}{{ end }}
 </div>
 <section class="section wrap">
-  {{ $pager := .Paginate .Pages.ByDate.Reverse }}
   {{- if $pager.Pages }}
   {{ partial "card-grid.html" $pager.Pages }}
   {{ template "_internal/pagination.html" . }}

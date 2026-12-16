@@ -1,5 +1,6 @@
 +++
 title = "CORS Misconfiguration: What Access-Control-Allow-Origin Actually Permits"
+seoTitle = "CORS Misconfiguration: What Allow-Origin Actually Permits"
 date = 2026-10-08T08:15:00Z
 tags = ["appsec", "api-security"]
 categories = ["appsec"]

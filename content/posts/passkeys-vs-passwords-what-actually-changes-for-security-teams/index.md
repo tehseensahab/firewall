@@ -1,5 +1,6 @@
 +++
 title = "Passkeys vs Passwords: What Actually Changes for Security Teams?"
+seoTitle = "Passkeys vs Passwords: What Changes for Security Teams?"
 date = 2026-10-06T09:00:00Z
 tags = ["authentication", "iam"]
 categories = ["identity-access"]

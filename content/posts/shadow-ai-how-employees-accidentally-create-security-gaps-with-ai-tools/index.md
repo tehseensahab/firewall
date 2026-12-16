@@ -1,5 +1,6 @@
 +++
 title = "Shadow AI: How Employees Accidentally Create Security Gaps With AI Tools"
+seoTitle = "Shadow AI: How Employees Create Security Gaps With AI Tools"
 date = 2026-11-17T09:00:00Z
 tags = ["ai security", "process"]
 categories = ["ai-security"]

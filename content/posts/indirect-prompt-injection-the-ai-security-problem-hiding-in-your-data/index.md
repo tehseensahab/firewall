@@ -1,5 +1,6 @@
 +++
 title = "Indirect Prompt Injection: The AI Security Problem Hiding in Your Data"
+seoTitle = "Indirect Prompt Injection: The Risk Hiding in Your Data"
 date = 2026-11-09T09:00:00Z
 tags = ["ai security"]
 categories = ["ai-security"]

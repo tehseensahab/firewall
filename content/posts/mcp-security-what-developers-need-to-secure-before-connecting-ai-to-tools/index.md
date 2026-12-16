@@ -1,5 +1,6 @@
 +++
 title = "MCP Security: What Developers Need to Secure Before Connecting AI to Tools"
+seoTitle = "MCP Security: What to Secure Before Connecting AI to Tools"
 date = 2026-11-13T09:00:00Z
 tags = ["ai security"]
 categories = ["ai-security"]

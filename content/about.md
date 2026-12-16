@@ -1,5 +1,6 @@
 +++
 title = "About"
+seoTitle = "About FirewallSync: Who We Are and What We Cover"
 description = "FirewallSync is an independent publication of practical cybersecurity writing for the engineers who have to implement security, not just audit it."
 +++
 
