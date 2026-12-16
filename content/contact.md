@@ -14,7 +14,7 @@ Found an error, or have a topic we should cover? Email **editorial@firewallsync.
 
 ## Advertising and placements
 
-Email **contact@tehseenarbab.com** with your site, the proposed topic and a writing sample. See [Advertise](/advertise/).
+Email **editorial@firewallsync.com** with your site, the proposed topic and a writing sample. See [Advertise](/advertise/).
 
 ## What to include
 

@@ -9,7 +9,7 @@ FirewallSync accepts a limited number of guest contributions from writers and ag
 
 **What we don't accept:** gambling, adult, or unrelated affiliate content; guest posts with more than one promotional link; anything that reads like a press release.
 
-To inquire about a placement, email **contact@tehseenarbab.com** with your site, the proposed topic, and a writing sample.
+To inquire about a placement, email **editorial@firewallsync.com** with your site, the proposed topic, and a writing sample.
 
 ## How paid placements are labeled
 
