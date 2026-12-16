@@ -8,7 +8,7 @@ We try to get things right. When we don't, we fix it in the open.
 
 ## How to report an error
 
-Send the article URL, what is wrong and, if you can, a source that shows the correct information. Email **editors@firewallsync.com** or see the [contact page](/contact/). We read every report.
+Send the article URL, what is wrong and, if you can, a source that shows the correct information. Email **editorial@firewallsync.com** or see the [contact page](/contact/). We read every report.
 
 ## What we do
 

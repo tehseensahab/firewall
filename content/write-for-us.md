@@ -47,7 +47,7 @@ Accepted articles carry your name, a short bio and one link to your site or prof
 
 ## How to pitch
 
-Email **editors@firewallsync.com** with:
+Email **editorial@firewallsync.com** with:
 
 1. A working title and two or three sentences on what the article covers and who it is for
 2. An outline, or a draft if you have one

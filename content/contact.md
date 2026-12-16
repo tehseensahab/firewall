@@ -6,11 +6,11 @@ description = "How to reach the FirewallSync team for pitches, corrections and a
 
 ## Pitches and guest posts
 
-Send a short pitch and a draft or outline to **editors@firewallsync.com**. See [Write for Us](/write-for-us/) for what we publish.
+Send a short pitch and a draft or outline to **editorial@firewallsync.com**. See [Write for Us](/write-for-us/) for what we publish.
 
 ## Corrections and tips
 
-Found an error, or have a topic we should cover? Email **editors@firewallsync.com** with the article URL and what should change. See our [corrections policy](/corrections/).
+Found an error, or have a topic we should cover? Email **editorial@firewallsync.com** with the article URL and what should change. See our [corrections policy](/corrections/).
 
 ## Advertising and placements
 

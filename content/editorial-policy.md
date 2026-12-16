@@ -61,4 +61,4 @@ We publish guest articles from practitioners. Guest posts meet the same sourcing
 
 ## Contact
 
-To report an error, suggest a topic or ask about this policy, email **editors@firewallsync.com** or see the [contact page](/contact/).
+To report an error, suggest a topic or ask about this policy, email **editorial@firewallsync.com** or see the [contact page](/contact/).
