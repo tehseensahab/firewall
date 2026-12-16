@@ -200,3 +200,4 @@ imdsv2-hop-limit-containers-httpputresponsehoplimit-sdk-fallback | IMDSv2 Hop Li
 python-url-parsing-ssrf-urlsplit-vs-requests-vs-httpx | Python URL Parsing SSRF: urlsplit vs requests vs httpx | 2026-12-09 | ["appsec"] | python url parsing ssrf
 cve-id-reserved-meaning-time-to-publish-cve-services-api | CVE ID Reserved: What It Means and How Long Until Published | 2026-12-11 | ["security-operations"] | cve id reserved
 dns-rebinding-ssrf-python-pin-ip-requests-httpx | DNS Rebinding SSRF in Python: Pin the IP in requests, httpx | 2026-12-14 | ["appsec"] | dns rebinding ssrf python
+azure-imds-ssrf-metadata-true-header-msp-aks | Azure IMDS SSRF: What Metadata:true Blocks and Misses | 2026-12-16 | ["cloud-security"] | azure imds

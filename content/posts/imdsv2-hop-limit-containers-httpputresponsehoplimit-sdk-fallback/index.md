@@ -175,7 +175,7 @@ The hop limit is the network half of IMDSv2's design. The application half is th
 
 The hop limit adds a boundary that holds even against a fully controlled request. In our lab, a raw `curl -X PUT` with the correct header got no token from the container namespace at hop limit 1. So for a pod that should never act as the node, `required` plus hop limit 1 holds up even if an SSRF bug lets the attacker set the method and headers.
 
-It does not fix the SSRF bug, and it does nothing for a vulnerable process on the host network. The layered controls in the [SSRF prevention guide](/posts/ssrf-explained-how-server-side-request-forgery-works-and-how-to-prevent-it/) still apply: validate resolved addresses, disable redirects, and block link-local egress.
+It does not fix the SSRF bug, and it does nothing for a vulnerable process on the host network. The layered controls in the [SSRF prevention guide](/posts/ssrf-explained-how-server-side-request-forgery-works-and-how-to-prevent-it/) still apply: validate resolved addresses, disable redirects, and block link-local egress. For the Azure equivalent, which has no hop limit setting, see [what the `Metadata: true` header blocks and misses](/posts/azure-imds-ssrf-metadata-true-header-msp-aks/).
 
 If you track SSRF in your dependencies, those CVE records are classified as CWE-918. Our guide to [reading `problemTypes` and `cweId` from CVE JSON](/posts/cve-problemtypes-cweid-cwe-from-cve-json/) shows how to filter for it, and the [vulnerability prioritization workflow](/posts/vulnerability-prioritization-workflow-cve-record-to-patch-ticket/) covers how to rank what you find. An SSRF CVE in a service running on a node with IMDSv1 enabled deserves a higher priority than the same CVE behind `required` and hop limit 1.
 

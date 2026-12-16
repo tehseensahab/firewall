@@ -72,7 +72,7 @@ An SSRF bug that can reach that address may be able to retrieve credentials and 
 | Google Cloud | `169.254.169.254`, `metadata.google.internal` | Requires the `Metadata-Flavor: Google` header. Requests carrying `X-Forwarded-For` are rejected |
 | Azure | `169.254.169.254` | Requires the `Metadata: true` header. Requests carrying `X-Forwarded-For` are rejected |
 
-IMDS stands for Instance Metadata Service. The header requirements matter because many SSRF bugs give the attacker control of the URL only, not the HTTP method or headers. They stop helping when the vulnerable feature lets the attacker set headers too, which some webhook and integration features do by design.
+IMDS stands for Instance Metadata Service. The header requirements matter because many SSRF bugs give the attacker control of the URL only, not the HTTP method or headers. They stop helping when the vulnerable feature lets the attacker set headers too, which some webhook and integration features do by design. We tested that gap in [Azure IMDS SSRF](/posts/azure-imds-ssrf-metadata-true-header-msp-aks/): common HTTP clients carried a custom `Metadata` header across a redirect to the metadata address.
 
 On AWS, both versions are accepted by default according to the [EC2 documentation](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/configuring-instance-metadata-service.html), so IMDSv1 stays reachable until you require IMDSv2. The commands for that are in the hardening section below.
 
