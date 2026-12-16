@@ -104,3 +104,11 @@ One line per source: domain, page or data path | works / fails (how) | workaroun
 - sources.debian.org/src/... via WebFetch | fails: bot-check interstitial | read installed package source in a venv instead | 2026-12-14
 - github.com/encode/httpx/blob/master/docs/advanced/extensions.md via WebFetch | works (paraphrase only; quote came back partial) | 2026-12-14
 - Hugo 0.152.2 tarball from github.com releases | works | 2026-12-14
+## Learned 2026-12-16
+- raw.githubusercontent.com/MicrosoftDocs/{azure-compute-docs/main/articles/virtual-machines/**,entra-docs/main/docs/identity/managed-identities-azure-resources/*}.md | works | verbatim Microsoft text + ms.date | 2026-12-16
+- azure-aks-docs raw path for imds-restriction | 404 | WebFetch learn.microsoft.com/azure/aks/imds-restriction after WebSearch | 2026-12-16
+- docs.cloud.google.com metadata page via WebFetch | works with offset 100000; first 100k chars are navigation | 2026-12-16
+- github.com/Azure/GuestProxyAgent clone | source read works; cargo build/test denied by auto-mode classifier | do not build; model documented rules and label it | 2026-12-16
+- apt nginx-light, Go 1.24 httputil, iptables owner match inside ip netns; 169.254.169.254/32 on netns lo | works | reusable IMDS lab | 2026-12-16
+- Ubersuggest keyword_overview (locId 2840) | works; keyword_suggestions returned empty for niche seeds | use match_keywords | 2026-12-16
+- Cover crop: committing cover.jpg with the post is kept by fetch-covers (existing files skipped) | works | use to crop out branding | 2026-12-16
