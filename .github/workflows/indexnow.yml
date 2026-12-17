@@ -1,0 +1,43 @@
+name: Submit URLs to IndexNow
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "content/**.md"
+      - "scripts/indexnow.py"
+      - ".github/workflows/indexnow.yml"
+  # Catches scheduled posts that go live with the daily rebuild.
+  workflow_run:
+    workflows: ["Daily rebuild for scheduled posts"]
+    types: [completed]
+  workflow_dispatch:
+    inputs:
+      all:
+        description: "Submit every URL in the sitemap"
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+jobs:
+  submit:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Wait for the Cloudflare Pages deploy
+        if: github.event_name != 'workflow_dispatch'
+        run: sleep 240
+      - name: Submit new and changed URLs
+        env:
+          SINCE: ${{ github.event.before }}
+          ALL: ${{ inputs.all }}
+        run: |
+          args=(--since "$SINCE")
+          if [ "$ALL" = "true" ]; then args+=(--all); fi
+          python3 scripts/indexnow.py "${args[@]}"

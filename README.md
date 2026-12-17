@@ -28,6 +28,10 @@ Covers are processed with `.Fill "1200x630 webp q80"` (needs Hugo extended); wit
 
 Future-dated posts publish when the site is rebuilt after their date. `.github/workflows/daily-rebuild.yml` calls the Cloudflare Pages deploy hook (`CLOUDFLARE_DEPLOY_HOOK_URL` secret) daily at 09:15 UTC.
 
+## IndexNow (Bing)
+
+`.github/workflows/indexnow.yml` runs `scripts/indexnow.py` after content pushes and after the daily rebuild. It sends changed pages, plus posts dated in the last 2 days, to IndexNow. To send the whole sitemap, run the workflow by hand with `all` ticked. The key file is `static/<32 hex characters>.txt`; it is public by design, so keep it in place.
+
 ## AI-friendly outputs
 
 - `/llms.txt` — curated index by topic; `/llms-full.txt` — full text of every article
