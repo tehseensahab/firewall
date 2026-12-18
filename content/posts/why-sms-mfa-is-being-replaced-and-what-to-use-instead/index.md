@@ -22,7 +22,7 @@ Beyond SIM swapping, the SS7 signaling protocol underlying much of global teleco
 
 ## Real-time phishing relay defeats SMS the same way it defeats any OTP
 
-Independent of carrier-level attacks, an adversary-in-the-middle phishing kit can simply ask the victim to type their SMS code into a fake login page and relay it to the real service in real time — this works against any one-time code delivered through any channel, SMS included, because the code itself carries no information about which site it's legitimately being used on. This is the same structural weakness that affects authenticator-app codes and any other OTP-based MFA that isn't cryptographically bound to the origin — SMS just adds the carrier-level attack surface on top of this shared weakness.
+Independent of carrier-level attacks, an adversary-in-the-middle phishing kit can simply ask the victim to type their SMS code into a fake login page and relay it to the real service in real time — this works against any one-time code delivered through any channel, SMS included, because the code itself carries no information about which site it's legitimately being used on. This is the same structural weakness that affects authenticator-app codes and any other OTP-based MFA that isn't cryptographically bound to the origin — SMS just adds the carrier-level attack surface on top of this shared weakness. For a non-technical version to share with family, see [how to check a scam text from "Apple"](/posts/scam-text-from-apple/).
 
 ## What regulators and standards bodies actually say
 

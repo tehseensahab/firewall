@@ -2,8 +2,8 @@
 
 Where this file conflicts with the scheduled prompt, this file wins, except on cadence, article count and quality gates, where the scheduled prompt wins.
 
-## Cadence (owner decision 2026-12-15)
-- 1 run/week (Wed), 1 article per run; topics chosen with Ubersuggest volume + trend. If no topic passes the quality gates, refresh an existing post instead.
+## Cadence (owner decision 2026-12-16)
+- Mon/Wed/Fri until Jan 13 2027, then Wed; 1 article per run; plain-English security for everyday readers; topics chosen with Ubersuggest volume + trend. If no topic passes the quality gates, refresh an existing post instead.
 
 ## SEO audit rules (2026-12-16, every new post)
 - `title` is the H1. If it is over 60 characters, also set `seoTitle` (60 max, no site name); it becomes the <title> tag. Under 60, the template adds " · FirewallSync" only when it fits.

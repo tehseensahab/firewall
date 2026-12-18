@@ -10,7 +10,7 @@ imageAlt = "Person holding a smartphone showing a fingerprint prompt"
 imageCredit = "Photo by [Onur Binay](https://unsplash.com/photos/Uw_8vSroCSc) on Unsplash"
 +++
 
-MFA fatigue attacks — also called push bombing — don't exploit a technical flaw. They exploit the fact that most MFA rollouts treat "any second factor" as good enough, when the factor's design determines whether an exhausted employee at 11pm taps "approve" just to make the notifications stop.
+MFA fatigue attacks — also called push bombing — don't exploit a technical flaw. They exploit the fact that most MFA rollouts treat "any second factor" as good enough, when the factor's design determines whether an exhausted employee at 11pm taps "approve" just to make the notifications stop. (Got a suspicious message about your own Apple Account instead? See our plain-English guide to [checking a text that claims to be from Apple](/posts/scam-text-from-apple/).)
 
 ## Number matching isn't optional anymore
 
