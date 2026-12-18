@@ -52,3 +52,7 @@ Claims: 20 verified, 2 qualified, 2 removed (how common these texts are / why Ap
 1. "Does Apple Text You About Unusual Activity?" | does apple send text messages about unusual activity 720/39, trend not checked | people unsure if an alert is real | Apple 102568, 102606, Personal Safety guide | overlaps today's post: better as a refresh of it than a new post
 2. "Apple Pay Scams: Can You Get Your Money Back?" | keyword data not checked | people who already paid | Apple 102461, FTC, CFPB | gain: refund odds by payment type
 3. "Got a Verification Code You Didn't Ask For?" | keyword data not checked | common worry | Apple 102560, Google, Microsoft, FTC | gain: what it means per service, what to change first
+
+## Publication
+Live check by curl (200, title, cover alt text); WebFetch of the live page timed out on an approval request. Mobile layout checked at 390 px: no sideways scroll.
+Owner note: the site header still says "Practical cybersecurity writing for engineering teams that ship fast." Not changed.

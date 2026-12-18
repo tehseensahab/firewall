@@ -44,7 +44,8 @@ One line per source: domain, page or data path | works / fails (how) | workaroun
 - Hugo 0.171.1 (latest, git ls-remote tags) | fails on this theme: ".Site.Data was removed" | install hugo_extended_0.152.2 tarball from github.com releases | 2026-12-07
 - docs.aws.amazon.com AWSEC2/eks/sdkref/al2023 pages via WebFetch (.md or .html from search results) | works (stored copies) | 2026-12-07
 - unsplash.com photo pages via WebFetch | works; plus.unsplash.com "premium_" ids are Unsplash+ (skip) | check cover.jpg for logos after fetch | 2026-12-07
-- firewallsync.com live check via WebFetch | 2026-12-07 asked for approval and timed out | curl -s from shell returns 200; use it | 2026-12-07
+- firewallsync.com live check via WebFetch | fails: asks for approval and times out (2026-12-07, 2026-12-18) | skip it; curl -s from the shell returns the page | 2026-12-18
+- git: the starting checkout can be on a detached HEAD, so git pull does nothing | run git checkout main first, then pull | 2026-12-18
 ## Learned 2026-12-09
 - PyPI installs into a venv (requests, httpx, urllib3, yarl, rfc3986) | works | read library source from site-packages for verbatim regex/line refs | 2026-12-09
 - Python HTTP-client tests from the shell | gotcha: HTTPS_PROXY makes clients resolve the agent proxy (127.0.0.1); run with env -i PATH=... to clear proxy vars | 2026-12-09
