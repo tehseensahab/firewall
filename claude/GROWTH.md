@@ -9,7 +9,102 @@ One entry per week, newest on top. Each entry records the data, what we changed 
 - Cadence: Mon/Wed/Fri, 1 deep article per run (from Dec 7). Refresh an existing post when no topic passes the quality gates.
 - Priority: get pages back into Google's index. Depth and originality matter more than coverage.
 - Topics: CVE-record cluster and SSRF depth follow-ups (the only posts still showing in the top 3). No generic head-term explainers.
-- Decision pending (owner): prune or consolidate thin and overlapping posts (see Week 10).
+
+---
+
+## Week 11 — Dec 10–16, 2026 (reviewed Fri Dec 18)
+
+The log has no Dec 11 review, so Dec 3–9 has no entry of its own. It is the comparison week here and is backfilled in History. The index comparison is against Dec 4.
+
+### Scorecard
+| Metric | This week | Last week (Dec 3–9) | Change |
+|---|---|---|---|
+| Clicks | 0 | 0 | 0 |
+| Impressions | 2 | 3 | -1 |
+| Avg position | 1.5 | 6.0 | -4.5 (better, but only 2 impressions: not meaningful) |
+| Posts published | 3 | 7 | -4 |
+| Posts refreshed | 0 | 0 | 0 |
+| Index sample: indexed | 1 of 8 | 2 of 7 (Dec 4) | -1 (SSRF explainer dropped) |
+
+Posts published: CVE ID Reserved (`cve-id-reserved-meaning-time-to-publish-cve-services-api`, Dec 11), DNS Rebinding SSRF in Python (`dns-rebinding-ssrf-python-pin-ip-requests-httpx`, Dec 14), Azure IMDS SSRF (`azure-imds-ssrf-metadata-true-header-msp-aks`, Dec 16). Posts have no `lastmod` field, so refreshes were checked in the git log: only link, title and email-markup edits.
+
+### Index check
+| URL | Status | Last crawl | vs Dec 4 |
+|---|---|---|---|
+| / | Indexed | Dec 13 | same |
+| ssrf-explained | Crawled – currently not indexed | Dec 6 | **lost** |
+| cisa-kev-json-feed | Crawled – currently not indexed | Oct 26 | same |
+| cve-record-states | Crawled – currently not indexed | Nov 30 | same |
+| epss-data-feed-columns | Crawled – currently not indexed | Oct 16 | same |
+| verify-signed-container-images | Crawled – currently not indexed | Nov 30 | same |
+| the-api-key-mistakes | Crawled – currently not indexed | Oct 30 | same |
+| azure-imds-ssrf (newest, Dec 16) | URL is unknown to Google | never | new |
+
+**New finding: all 6 posts published since Dec 7 are "URL is unknown to Google"** (extra check: IMDSv2 hop limit Dec 7, Python URL parsing Dec 9, CVE ID Reserved Dec 11, DNS rebinding Dec 14, Azure IMDS Dec 16, Scam Text From Apple Dec 18). All 6 are in the live sitemap and linked from the homepage.
+
+Sitemaps: sitemap.xml 219 URLs, read Dec 16, 0 errors. news-sitemap.xml 6 URLs, last read Nov 29, 0 errors.
+
+### Top pages
+| Page | Impressions | Clicks | Position |
+|---|---|---|---|
+| / | 2 (last week 2) | 0 | 1.5 |
+
+No other page had impressions. Four posts with 1 impression each last week had none: data minimization, REST API checklist, OAuth tokens, SSRF explainer. The query report is empty; Google hides low-volume queries. Both impressions came on Dec 14.
+
+### Working
+- The homepage is indexed and was recrawled on Dec 13.
+- The main sitemap was read on Dec 16 with no errors; the sampled pages show no robots, fetch or canonical problem.
+- The lower cadence held: 3 posts, all with original lab or dataset work according to the editorial logs.
+
+### Not working
+- No sampled post is indexed any more; only the homepage is.
+- Google has not crawled any of the 6 newest posts. Interpretation: the problem has widened from "crawled but rejected" to "not crawled at all", which fits low crawl demand for the site. The newest posts may simply be too recent, but Dec 7 and 9 are not.
+- Interpretation: quality gates on new posts cannot show a result while those posts are not crawled, so this week says nothing about whether deeper posts work.
+
+### Changes made this week
+- 3 posts published (above), with links to and from related posts.
+- Dec 16: technical fixes (commit 2503757; see the entry below).
+- Dec 16, owner decisions: new posts switch to everyday readers (12 posts, Mon/Wed/Fri, Dec 18–Jan 13, then Wednesdays); old technical posts stay live with no noindex, pruning or redirects. Plan: project doc `claude/everyday-readers-plan-2026-12.md`.
+- Just after the window: IndexNow for Bing (Dec 17) and the first everyday-reader post (Dec 18).
+
+### Score last week's plan (Week 10)
+1. 3 deep posts on Dec 7, 9 and 11: **partly**. All 3 went out with original work logged, but they run to about 3,000–3,450 words (raw count, including code and tables) against the 1,800–2,800 gate.
+2. No further index losses: **not done**. The SSRF explainer dropped out; no post came back.
+3. Owner notes the site-wide "Crawled – currently not indexed" count: **not done** (no figure recorded here).
+4. Owner decision on pruning: **done**. Decided Dec 16: leave the posts as they are.
+5. Tag and category pages: **done**. Tag pages are noindex and out of the sitemap (Dec 16).
+
+### Plan for next week (score these on Dec 25)
+1. Publish the planned posts: FedEx scam text (Dec 21) and AI scam calls (Dec 23). Target: 3 posts in the Dec 17–23 window, including Dec 18.
+2. Discovery check on the 6 posts listed above plus the 2 new ones. Target: at least 3 of 8 crawled (now 0 of 6).
+3. Owner: in GSC, URL Inspection → Request indexing for the homepage, SSRF explainer, Scam Text From Apple and the 2 new posts. Target: all 5 requested by Dec 23.
+4. Index check on the same sample. Target: at least 2 of 8 indexed.
+5. Owner: from the GSC Pages report, record the totals for "Indexed", "Crawled – currently not indexed" and "Discovered – currently not indexed". Target: 3 numbers in the next entry.
+
+### Pivot triggers
+- Index sample still at 2 of 8 or lower after 3 weeks (counted from Dec 4, due **Dec 25**) → fix-only mode: no new posts; refresh instead. Status: week 2 of 3, **not fired**, now at 1 of 8.
+- Indexed count rising → hold 3 posts a week, and only increase volume after impressions are above 150/week for 2 weeks in a row. Status: not fired.
+- New: fewer than 3 of the 8 newest posts crawled by Jan 1 → treat discovery as the main problem and put effort into internal links and earning external links before more posts.
+
+### Decision needed (owner)
+1. By Dec 25: if the sample is still at 2 of 8 or lower, the fix-only trigger fires and says "no new posts". That conflicts with the everyday-reader plan running to Jan 13. Which one wins?
+2. "Current plan" above still lists CVE-record and SSRF topics, which the Dec 16 decision replaced. The review did not change it because no trigger fired. OK to rewrite it to match? (The publishing runs already follow the new plan through DAILY.md.)
+
+---
+
+## IndexNow (Bing) — Dec 17, 2026 (commit 383ab6f)
+- Added the key file, `scripts/indexnow.py` and the workflow `indexnow.yml`. It runs after content pushes and after the daily rebuild, and sends changed pages plus posts dated in the last 2 days. Publishing runs don't need to do anything.
+- First run submitted 2 URLs: HTTP 202 (received, key validation pending). Older posts have not been submitted; run the workflow by hand with `all` ticked to send the whole sitemap.
+- Owner: confirm firewallsync.com is in Bing Webmaster Tools. No effect on Google.
+
+---
+
+## Technical fixes — Dec 16, 2026 (Ubersuggest audit, score 72, commit 2503757)
+- Cloudflare email obfuscation was replacing purls and `module@version` strings with "[email protected]" for crawlers on 18 posts (mostly the VEX/CSAF/OSV cluster). Fixed with `email_off` comments in baseof.html. Watch whether these posts return to the index.
+- Sitemap listed 286 noindex tag pages (286 of 505 URLs). Removed; it now has 219 URLs. Tag pages stay noindex on purpose. Tags used by one post are no longer linked (286 → 97 linked tag pages).
+- New `seoTitle` field: all titles are 30–60 characters, H1s unchanged.
+- Two Kubernetes admission-policy slugs shortened with 301s (neither was indexed).
+- Expanded Contact, Advertise, Topics and Fundamentals pages.
 
 ---
 
@@ -50,6 +145,8 @@ Sitemaps are healthy: sitemap.xml has 381 URLs (read Nov 22) and news-sitemap.xm
 | Nov 12–18 | 3 | 0 | 21 |
 | Nov 19–25 | 5 | 0 | 21 |
 | Nov 26–Dec 2 | 13 | 0 | 21 |
+| Dec 3–9 (no review, backfilled Dec 18) | 3 | 0 | 7 |
+| Dec 10–16 | 2 | 0 | 3 |
 
 Impressions peaked at 451 in the week of Oct 15–21. They dropped by about 97% from Oct 26, and the drop matches the last crawl dates of the deindexed posts. Publishing about 20 posts a week (194 in 10 weeks) did not bring them back.
 
@@ -72,7 +169,7 @@ Impressions peaked at 451 in the week of Oct 15–21. They dropped by about 97% 
 2. Index check on the same 8 URLs. Target: no further losses. Stretch: one previously deindexed post indexed again.
 3. Owner: in GSC, Pages report → "Crawled – currently not indexed" → note the total count here, so the sample check has a site-wide figure to compare against.
 4. Owner decision: prune or consolidate. Candidates: hacking-news trial posts, timely CVE posts older than 30 days with no impressions, and explainers that overlap each other. Options: merge with 301 redirects, add noindex, or leave as they are.
-5. Check whether tag and category pages (part of the 381 sitemap URLs) should be noindexed.
+5. Check whether tag and category pages (part of the 381 sitemap URLs) should be noindexed. (Done Dec 16: tag pages are noindex and out of the sitemap; category pages stay indexable.)
 
 ### Pivot triggers
 - Index sample still at 2 of 8 or lower after 3 weeks → move to fix-only mode: no new posts; prune and refresh instead.
