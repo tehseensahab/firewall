@@ -10,6 +10,8 @@ imageAlt = "Skeleton keys on a wooden table"
 imageCredit = "Photo by [Nerene Grobler](https://unsplash.com/photos/_sLxcfdsqLQ) on Unsplash"
 +++
 
+**Use symmetric encryption to protect data when the same system, or parties who already share a key, will encrypt and decrypt it. Use asymmetric encryption to exchange a key with someone new, or to prove who sent or signed something.** Most real systems use both.
+
 Symmetric and asymmetric encryption get presented as two competing approaches to the same problem, which makes it easy to miss that almost every real-world secure system uses both together, each handling the specific part of the problem it's actually suited for. Understanding why explains a surprising amount of how protocols like TLS, SSH, and most secure messaging systems are actually built.
 
 ## Symmetric encryption: one key, fast, but requires a shared secret
@@ -34,7 +36,7 @@ Beyond key exchange, asymmetric cryptography also enables digital signatures, wh
 
 Most application developers don't choose between symmetric and asymmetric encryption directly — established protocols and libraries (TLS, established encryption libraries) make this decision internally, using the hybrid approach described above. The situations where the choice becomes a direct decision:
 
-**Encrypting data at rest, with no key exchange problem to solve** (a database column, a file on disk, where the same application will both encrypt and later decrypt it) is a symmetric encryption use case — there's no separate party to exchange a key with, so asymmetric cryptography's main advantage doesn't apply, and its performance cost isn't worth paying.
+**Encrypting data at rest, with no key exchange problem to solve** (a database column, a file on disk, where the same application will both encrypt and later decrypt it) is a symmetric encryption use case — there's no separate party to exchange a key with, so asymmetric cryptography's main advantage doesn't apply, and its performance cost isn't worth paying. Our guide to [encryption at rest vs in transit](/posts/encryption-at-rest-vs-encryption-in-transit-what-each-actually-protects-against/) covers what that does and doesn't protect. Passwords are a separate case: they should be hashed, not encrypted, as explained in [Argon2id vs bcrypt vs scrypt](/posts/password-hashing-argon2id-vs-bcrypt-vs-scrypt-which-to-use-and-with-what-parameters/).
 
 **Establishing trust or identity between two parties with no prior relationship** (verifying a certificate, establishing a new secure session, signing software to prove authenticity) is fundamentally an asymmetric cryptography problem, since it depends on the public/private key separation to work without a pre-shared secret.
 
