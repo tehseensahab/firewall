@@ -6,7 +6,7 @@ categories = ["fundamentals"]
 summary = "A text says Apple Pay was charged or your Apple Account is locked, and gives a number to call. Here is how to check safely in two minutes, how to tell a real Apple text from a fake one, and what to do if you already tapped, called or paid."
 description = "Got a text about an Apple Pay charge or a locked Apple Account? Don't call or tap. Check in Wallet and Settings instead, then report it. Here's how."
 author = "John Marshall"
-imageAlt = "Older woman in a pink cardigan sitting on a sofa at home and reading something on her smartphone"
+imageAlt = "Older woman with blonde hair and a pink cardigan smiling at her silver smartphone on a gray sofa, with colorful shelves and plants behind her"
 imageCredit = "Photo by [Vitaly Gariev](https://unsplash.com/photos/elderly-woman-smiling-while-looking-at-smartphone-cHbyGVOQspk) on Unsplash"
 takeaways = [
   "Don't call the number or tap the link in the text. Open Wallet and the App Store yourself and look for the charge.",
