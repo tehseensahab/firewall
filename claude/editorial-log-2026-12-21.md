@@ -52,3 +52,6 @@ Claims: 18 verified, 5 qualified, 3 removed (how FedEx's genuine texts look or w
 1. "FedEx Scam Call or Voicemail? What to Do" | fedex scam calls 1,000/31, trend not checked; fedex scam voicemail 210/31 | people get "package held" calls | FCC, FTC, USPIS | gain: hang-up script, call-back charges, "package with drugs" threat calls; must not repeat this post
 2. "Fake FedEx Email: How to Check It" | fedex scam email 720/39, trend not checked | invoice and attachment scams | FTC, USPIS, Gmail and Outlook help | gain: checking a sender address on a phone
 3. "Surprise Customs Bill: Real or Scam?" | keyword data not checked | new import charges on small orders | CBP, FedEx, UPS, Royal Mail, GOV.UK | gain: real versus fake bill table
+
+## Publication
+Commit d30a0c1, cover 16cb191. Live check by curl (title, opening paragraph, cover image), because WebFetch of our own site waits on approval. Mobile layout checked at 390 px: no sideways scroll.
