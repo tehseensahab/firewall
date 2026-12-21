@@ -202,3 +202,4 @@ cve-id-reserved-meaning-time-to-publish-cve-services-api | CVE ID Reserved: What
 dns-rebinding-ssrf-python-pin-ip-requests-httpx | DNS Rebinding SSRF in Python: Pin the IP in requests, httpx | 2026-12-14 | ["appsec"] | dns rebinding ssrf python
 azure-imds-ssrf-metadata-true-header-msp-aks | Azure IMDS SSRF: What Metadata:true Blocks and Misses | 2026-12-16 | ["cloud-security"] | azure imds
 scam-text-from-apple | Scam Text From Apple? How to Check If It's Real | 2026-12-18 | ["fundamentals"] | scam text from apple
+fedex-scam-text | FedEx Scam Text? How to Check Your Package Safely | 2026-12-21 | ["fundamentals"] | fedex scam text

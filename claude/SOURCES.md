@@ -81,3 +81,9 @@ One line per source: domain, page or data path | works / fails (how) | workaroun
 - ncsc.gov.uk/collection/phishing-scams, reportfraud.police.uk (successor to Action Fraud), stopscamsuk.org.uk/159 | works | 7726, 0300 123 2040, 101 Scotland, 159 | 2026-12-18
 - aarp.org/money/scams-fraud, foxnews.com/tech (CyberGuy) | works | no date on AARP page; attribute Fox cases | 2026-12-18
 - Ubersuggest keyword_overview / match_keywords / keyword_suggestions | works | monthly data ended Jun 2026 | 2026-12-18
+## Learned 2026-12-21
+- fedex.com (all country versions, FAQs, report-fraud) via WebFetch | fails: "you don't have permission to view this webpage" | quote FedEx statements from goodmorningamerica.com and pressdemocrat.com (Jan 2020); app store listings work | 2026-12-21
+- WebFetch of URLs not returned by a search in the same run | asks for approval and times out, even for pages used in earlier runs | WebSearch first with allowed_domains, then fetch the result URL | 2026-12-21
+- fcc.gov, uspis.gov, ncsc.gov.uk/guidance, royalmail.com/help/scam-protection, wellsfargo.com bank-imposter, 6abc.com, ky3.com, click2houston.com | works | | 2026-12-21
+- aarp.org/money/scams-fraud/fake-usps-ups-smishing-texts | client_error; hawkcentral.com robots_disallowed; ups.com scam-text PDF has no text | | 2026-12-21
+- malwaretips.com, onlinethreatalerts.com | works | wording of current scam texts only; mark Qualified (MalwareTips links the Virginia cheque case to FedEx texts, but the police account says it began with fake bank texts) | 2026-12-21

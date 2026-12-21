@@ -160,6 +160,8 @@ Take a screenshot, or copy it into your family group chat.
 > 5. Send a screenshot to reportphishing@apple.com and forward the text to 7726.
 > 6. Already paid? Call the number on the back of your bank card now.
 
+Delivery companies get impersonated in the same way. If you have a text about a missed package, see [how to check a FedEx scam text](/posts/fedex-scam-text/).
+
 ## One thing that helps next time
 
 A fake Apple page can only steal a password if you type one in. Passkeys let you sign in with your face, fingerprint or screen lock instead, and they don't work on look-alike sites. Our guide to [passkeys and passwords](/posts/passkeys-vs-passwords-what-actually-changes-for-security-teams/) explains why. It was written for workplaces, but the first section applies to everyone.
