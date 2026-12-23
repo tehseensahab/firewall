@@ -6,7 +6,7 @@ categories = ["ai-security"]
 summary = "A call sounds exactly like your child, grandchild or partner, and they need money right now. Here is how to check in under a minute, what to say on the call, how to set up a family code word, and what to do if you already paid."
 description = "A loved one calls in a panic asking for money? Hang up and call them back on a number you know. What to say, a family code word plan, and steps if you paid."
 author = "John Marshall"
-imageAlt = "Older man in a checked shirt and dark knitted vest sitting on a grey sofa at home, looking down at a smartphone in his hand"
+imageAlt = "Older man in a checked shirt and navy cable-knit vest sitting on a grey sofa, looking down at a silver smartphone, with shelves and a plant against an orange and teal wall behind him"
 imageCredit = "Photo by [Vitaly Gariev](https://unsplash.com/photos/elderly-man-using-a-smartphone-on-a-couch-4M7HLn1r6ss) on Unsplash"
 takeaways = [
   "A familiar voice is not proof. The FTC says scammers can use a short audio clip to sound just like your family member.",
