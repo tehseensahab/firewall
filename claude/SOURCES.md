@@ -29,12 +29,6 @@ One line per source: domain, page or data path | works / fails (how) | workaroun
 - cwe.mitre.org/data/definitions/<n>.html via web-fetch | works, but long pages (e.g. 119) return only the top ~30% verbatim | Usage line reliable; do not quote Rationale unless verbatim | 2026-11-30
 - KEV cwes vs cvelistV5 problemTypes for all KEV CVEs (curl --parallel-max 16 -K cfg, 1,808 files) | works ~11 s; 2 newest KEV CVEs had no record | 2026-11-30
 - Hugo extended: curl releases/latest redirect parsing failed; use pinned v0.152.2 tarball | works | 2026-11-30
-## Learned 2026-12-01
-## Learned 2026-12-02
-- github.com/github/advisory-database git clone --depth 1 --filter=blob:none --sparse + sparse-checkout set advisories/github-reviewed | works (~38k OSV files, <2 min) | GHSA OSV corpus; README has database_specific table + GHSA regex | 2026-12-02
-- docs.github.com advisory-database, repository-security-advisories, malware-alerts pages via WebSearch(allowed_domains docs.github.com)+WebFetch | works | CNA/CVE-request, malware, EPSS quotes | 2026-12-03
-- github.com/pypa/advisory-database and google/oss-fuzz-vulns git clone --depth 1 | works (<1 min, YAML; PyYAML 6.0.3 installed) | GIT range corpus | 2026-12-03
-- Unsplash photo page WebFetch directly (no agent) | works: returns photographer, free/plus, photo-id | 2026-12-03
 ## Not available to these runs
 - gsc-wizard / Google Search Console | do not use | | 2026-10-26
 - firewallsync.com/posts/<slug>/?v=<commit> via curl -m 20 | works ~3 min after push | live QA (never use sleep >100 s in one call: 2 min tool timeout) | 2026-11-28
@@ -46,24 +40,11 @@ One line per source: domain, page or data path | works / fails (how) | workaroun
 - unsplash.com photo pages via WebFetch | works; plus.unsplash.com "premium_" ids are Unsplash+ (skip) | check cover.jpg for logos after fetch | 2026-12-07
 - firewallsync.com live check via WebFetch | fails: asks for approval and times out (2026-12-07, 2026-12-18) | skip it; curl -s from the shell returns the page | 2026-12-18
 - git: the starting checkout can be on a detached HEAD, so git pull does nothing | run git checkout main first, then pull | 2026-12-18
-## Learned 2026-12-09
-- PyPI installs into a venv (requests, httpx, urllib3, yarl, rfc3986) | works | read library source from site-packages for verbatim regex/line refs | 2026-12-09
-- Python HTTP-client tests from the shell | gotcha: HTTPS_PROXY makes clients resolve the agent proxy (127.0.0.1); run with env -i PATH=... to clear proxy vars | 2026-12-09
-- docs.python.org/3/library/urllib.parse.html, url.spec.whatwg.org (use offset 100000 for parser states), rfc-editor.org/rfc/rfc3986 (offset 100000 for sec 7), bugs.python.org/issue<n> | WebFetch after WebSearch works | 2026-12-09
-- www.python.org/pipermail/... | 302 to mail.python.org (not followed) | use bugs.python.org pages instead | 2026-12-09
-- Node 22 at /opt/node22/bin/node | works | WHATWG URL reference parser (new URL()) | 2026-12-09
 ## Learned 2026-12-11
 - cvelistV5 release asset naming: tag cve_<D>_0000Z holds <D>_all_CVEs_at_midnight.zip.zip (same date D, not D-1); probe with curl -sIL first | works 697 MB, census 25 s | 2026-12-11
 - github/advisory-database sparse clone incl. advisories/unreviewed | works but 4m39s (423k files); sparse-checkout github-reviewed only if unreviewed not needed | 2026-12-11
 - cve.org Resources PDFs (CNA_Rules_v4.2.1.pdf, RBP-CVE-IDs-Policy.pdf) via WebSearch+WebFetch | works; quotes >125 chars come back split | 2026-12-11
 - nvd.nist.gov/vuln/vulnerability-status and /general/FAQ-Sections/CVE-FAQs via WebFetch | fails: returns empty JS shell | 2026-12-11
-## Learned 2026-12-14
-- ip netns + /etc/netns/<ns>/resolv.conf + dnslib DNS on 127.0.0.53:53 | works (root) | real glibc resolver lab for DNS rebinding; `ip link add type dummy` fails (Unknown device type): bind extra IPs on the netns lo | 2026-12-14
-- raw.githubusercontent.com/{stripe/smokescreen/master/README.md,JordanMilne/Advocate/master/README.rst} | works | primary quotes for egress proxy / connect-time guard | 2026-12-14
-- requests.readthedocs.io/en/latest/user/quickstart/ and docs.python-requests.org/en/latest/user/advanced/ via WebSearch+WebFetch | works (stored copies) | redirects/proxies text; trust_env not on the page: cite sessions.py | 2026-12-14
-- sources.debian.org/src/... via WebFetch | fails: bot-check interstitial | read installed package source in a venv instead | 2026-12-14
-- github.com/encode/httpx/blob/master/docs/advanced/extensions.md via WebFetch | works (paraphrase only; quote came back partial) | 2026-12-14
-- Hugo 0.152.2 tarball from github.com releases | works | 2026-12-14
 ## Learned 2026-12-16
 - raw.githubusercontent.com/MicrosoftDocs/{azure-compute-docs/main/articles/virtual-machines/**,entra-docs/main/docs/identity/managed-identities-azure-resources/*}.md | works | verbatim Microsoft text + ms.date | 2026-12-16
 - azure-aks-docs raw path for imds-restriction | 404 | WebFetch learn.microsoft.com/azure/aks/imds-restriction after WebSearch | 2026-12-16
