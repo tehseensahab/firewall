@@ -44,3 +44,11 @@ In: scam-text-from-apple (after "What to say if Apple is on the phone"), fedex-s
 
 ## Hero
 Unsplash 4M7HLn1r6ss (photo-1758691030826-86a149b6278b), Vitaly Gariev, free licence; previewed, no logos.
+
+## Publication
+Live 2026-12-23 ~05:05 UTC (commits 3f9d4ee, 85b09e1 cover, 6bb9918 alt). Title, opening line, cover and inbound links confirmed by curl.
+
+## Next-session candidates (plan items, in order)
+1. Report a Scam Text on iPhone, Android, US and UK | report scam text messages 1,000 / SD 13 / stable (Dec 16 data) | people want to do something after a scam text | FTC ReportFraud, FCC, support.apple.com (Report Junk), support.google.com/messages, NCSC 7726 | exact taps per phone + what happens after each report (table)
+2. DMV Scam Text: Fake Fines and Licence Threats | department of motor vehicle scam text 2,900 / SD 21; dmv scam text 3,600 / SD 42 | waves of fake toll/fine texts | FTC, FBI IC3 toll-text PSA, state DMV fraud pages, DVLA (UK) | state-by-state "DMVs don't text fines" quotes + UK DVLA equivalent
+3. Is ChatGPT Safe? An Everyday Answer | is chatgpt safe 4,400 / SD 22 | parents and new users | OpenAI help (data controls), Google Gemini and Microsoft Copilot privacy pages, FTC, NCSC AI guidance | even-handed settings checklist across AI apps

@@ -87,3 +87,10 @@ One line per source: domain, page or data path | works / fails (how) | workaroun
 - fcc.gov, uspis.gov, ncsc.gov.uk/guidance, royalmail.com/help/scam-protection, wellsfargo.com bank-imposter, 6abc.com, ky3.com, click2houston.com | works | | 2026-12-21
 - aarp.org/money/scams-fraud/fake-usps-ups-smishing-texts | client_error; hawkcentral.com robots_disallowed; ups.com scam-text PDF has no text | | 2026-12-21
 - malwaretips.com, onlinethreatalerts.com | works | wording of current scam texts only; mark Qualified (MalwareTips links the Virginia cheque case to FedEx texts, but the police account says it began with fake bank texts) | 2026-12-21
+## Learned 2026-12-23
+- ic3.gov/PSA/<year>/PSA<id> (241203 AI fraud, 260615 couriers) | works (stored copies) | FBI quotes | 2026-12-23
+- consumer.ftc.gov articles/scammers-use-fake-emergencies-steal-your-money, what-do-if-you-were-scammed (long: paraphrase only) | works | 2026-12-23
+- fcc.gov/consumers/guides/deep-fake-audio-and-video-links-* | works; no review date on page | 2026-12-23
+- starlingbank.com/safe-phrases, support.apple.com/en-us/111106, support.google.com/assistant/answer/9118387, reportfraud.police.uk/contact-us, ncsc.gov.uk/collection/phishing-scams/report-scam-call | works | Report Fraud page has no Scotland/7726 info: use NCSC page | 2026-12-23
+- Unsplash: Getty "senior phone" results are Unsplash+; Vitaly Gariev everyday-home photos are free | works | 2026-12-23
+- firewallsync.com live check via curl -s -m 20 after ~100 s | works | 2026-12-23
