@@ -135,6 +135,8 @@ If you filled in a fake delivery page, be ready for a second trick. MalwareTips 
 
 Hang up. The [FTC's advice](https://consumer.ftc.gov/consumer-alerts/2024/03/never-move-your-money-protect-it-thats-scam) is simple: "Never move or transfer your money to 'protect it.'" Then call your bank yourself, using the number on your card.
 
+The same hang-up-and-call-back rule works if a call sounds like a relative asking for money. See [how to check an AI scam call that sounds like family](/posts/ai-scam-calls/).
+
 ## Report it, then block it
 
 Don't reply, not even to say "stop." Take a screenshot, then:

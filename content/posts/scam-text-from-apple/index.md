@@ -135,6 +135,8 @@ Hang up at once if the caller wants any of these:
 
 Apple says it never asks for your password or codes to provide support, and that it won't ask for payment by Apple Cash.
 
+If the voice on the line sounds like someone in your family instead, read [how to check AI scam calls that sound like family](/posts/ai-scam-calls/).
+
 ## How to report the text
 
 Take a screenshot first, because some of these steps delete the message.
