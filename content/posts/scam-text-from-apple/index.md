@@ -150,6 +150,8 @@ Take a screenshot first, because some of these steps delete the message.
 
 **In the UK,** if you lost money or were hacked, use [Report Fraud](https://www.reportfraud.police.uk/) or call **0300 123 2040** in England, Wales and Northern Ireland. In Scotland, call the police on **101**.
 
+Not sure which report fits your situation? Our guide to [reporting scam text messages](/posts/report-scam-text-messages/) has a table for the US and UK and explains what happens after you report.
+
 ## Save this and send it to your family
 
 Take a screenshot, or copy it into your family group chat.

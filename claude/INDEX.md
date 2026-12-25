@@ -204,3 +204,4 @@ azure-imds-ssrf-metadata-true-header-msp-aks | Azure IMDS SSRF: What Metadata:tr
 scam-text-from-apple | Scam Text From Apple? How to Check If It's Real | 2026-12-18 | ["fundamentals"] | scam text from apple
 fedex-scam-text | FedEx Scam Text? How to Check Your Package Safely | 2026-12-21 | ["fundamentals"] | fedex scam text
 ai-scam-calls | AI Scam Calls That Sound Like Family: How to Check | 2026-12-23 | ["ai-security"] | ai scam calls
+report-scam-text-messages | Report Scam Text Messages: iPhone, Android, US and UK | 2026-12-25 | ["fundamentals"] | report scam text messages

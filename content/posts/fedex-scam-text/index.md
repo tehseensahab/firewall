@@ -146,6 +146,8 @@ Don't reply, not even to say "stop." Take a screenshot, then:
 - **US:** report it at [ReportFraud.ftc.gov](https://reportfraud.ftc.gov/). If the text used the Postal Service's name, email **spam@uspis.gov** as well.
 - **UK:** if you lost money or were hacked, use [Report Fraud](https://www.reportfraud.police.uk/) or call **0300 123 2040** in England, Wales and Northern Ireland. In Scotland, call the police on **101**.
 
+Not sure which report fits your situation? Our guide to [reporting scam text messages](/posts/report-scam-text-messages/) has a table for the US and UK and explains what happens after you report.
+
 UK readers may see the same trick with Royal Mail's name. [Royal Mail](https://www.royalmail.com/help/scam-protection) says it does not ask by text for payment on an underpaid item and leaves a grey "Fee to Pay" card instead. It may text about a customs fee. Send fakes to **reportascam@royalmail.com**.
 
 ### Get fewer of these texts
