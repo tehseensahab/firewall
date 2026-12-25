@@ -75,3 +75,7 @@ One line per source: domain, page or data path | works / fails (how) | workaroun
 - starlingbank.com/safe-phrases, support.apple.com/en-us/111106, support.google.com/assistant/answer/9118387, reportfraud.police.uk/contact-us, ncsc.gov.uk/collection/phishing-scams/report-scam-call | works | Report Fraud page has no Scotland/7726 info: use NCSC page | 2026-12-23
 - Unsplash: Getty "senior phone" results are Unsplash+; Vitaly Gariev everyday-home photos are free | works | 2026-12-23
 - firewallsync.com live check via curl -s -m 20 after ~100 s | works | 2026-12-23
+## Learned 2026-12-25
+- consumer.ftc.gov/articles/how-recognize-report-spam-text-messages, ftc.gov press releases, ic3.gov/Home/FAQ, fbi.gov/investigate/cyber/alerts/2025/*, consumercomplaints.fcc.gov articles, ofcom.org.uk 7726 page, about.att.com forward_7726, reportfraud.police.uk/what-happens-when-i-make-a-report, samsung.com/us/support/answer/* | works | | 2026-12-25
+- reportfraud.ftc.gov/faq | fails: ROBOTS_UNREACHABLE | use consumer.ftc.gov consumer alerts | 2026-12-25
+- fcc.gov/consumers/guides/stop-unwanted-robocalls-and-texts | client_error | use fcc.gov blog 2020/03/02 or consumercomplaints.fcc.gov | 2026-12-25
