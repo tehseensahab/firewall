@@ -79,3 +79,8 @@ One line per source: domain, page or data path | works / fails (how) | workaroun
 - consumer.ftc.gov/articles/how-recognize-report-spam-text-messages, ftc.gov press releases, ic3.gov/Home/FAQ, fbi.gov/investigate/cyber/alerts/2025/*, consumercomplaints.fcc.gov articles, ofcom.org.uk 7726 page, about.att.com forward_7726, reportfraud.police.uk/what-happens-when-i-make-a-report, samsung.com/us/support/answer/* | works | | 2026-12-25
 - reportfraud.ftc.gov/faq | fails: ROBOTS_UNREACHABLE | use consumer.ftc.gov consumer alerts | 2026-12-25
 - fcc.gov/consumers/guides/stop-unwanted-robocalls-and-texts | client_error | use fcc.gov blog 2020/03/02 or consumercomplaints.fcc.gov | 2026-12-25
+## Learned 2026-12-28
+- dmv.ca.gov/portal/dmv-scam-alert, dmv.ny.gov/news, ncdot.gov press releases, dmv.virginia.gov/news, txdmv.gov body-files PDFs (paraphrase only), usa.gov/state-motor-vehicle-services | works (stored copies) | ask for verbatim twice on CA page | 2026-12-28
+- gov.uk DVLA tips and DVSA parking-fine warning, consumer.ftc.gov 2025/2026 traffic-ticket alerts + "What to do if you were scammed" PDF, ic3.gov PSA240412 (toll) | works | | 2026-12-28
+- ic3.gov PSA251219 and PSA261016 | works but not about DMV/toll texts | | 2026-12-28
+- Hugo builds skip posts dated after current UTC time (runs start ~04:50Z) | set date earlier than now | | 2026-12-28

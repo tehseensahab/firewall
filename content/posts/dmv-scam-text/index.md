@@ -6,7 +6,7 @@ categories = ["fundamentals"]
 summary = "Got a text saying you owe the DMV for a ticket or your license will be suspended? Here is how to check it in 30 seconds, how to look up a real ticket safely, and what to do if you already tapped or paid."
 description = "A text from the DMV about an unpaid ticket is almost always a scam. Don't tap the link. How to check a real ticket and what to do if you already paid."
 author = "John Marshall"
-imageAlt = "Man checking his phone beside parked cars"
+imageAlt = "Young man with short dark hair, in a patterned black hooded jacket and jeans, looking down at a smartphone in a car park, with a dark saloon car and a chain-link fence and trees behind him"
 imageCredit = "Photo by [Maria Sime](https://unsplash.com/photos/a-man-standing-next-to-a-car-looking-at-his-cell-phone-FZXkOOoCGkE) on Unsplash"
 takeaways = [
   "State DMVs say they don't ask for payment by text. California: \"The DMV does not send text messages with links to make payments.\"",
