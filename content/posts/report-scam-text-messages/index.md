@@ -148,7 +148,7 @@ It's worth knowing this up front so you aren't left waiting for a call that won'
 
 ## Know the scam you're reporting
 
-If you're not sure whether a text is fake, these guides show how to check the common ones: a [text claiming to be from Apple](/posts/scam-text-from-apple/), a [FedEx delivery text](/posts/fedex-scam-text/), and phone calls where [an AI voice sounds like family](/posts/ai-scam-calls/). In every case, check by going to the company's real app or website yourself, never through the link.
+If you're not sure whether a text is fake, these guides show how to check the common ones: a [text claiming to be from Apple](/posts/scam-text-from-apple/), a [FedEx delivery text](/posts/fedex-scam-text/), a [DMV text about an unpaid ticket](/posts/dmv-scam-text/), and phone calls where [an AI voice sounds like family](/posts/ai-scam-calls/). In every case, check by going to the company's real app or website yourself, never through the link.
 
 ## Sources and verification
 

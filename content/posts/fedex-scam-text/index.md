@@ -169,7 +169,7 @@ Copy this into your family group chat or stick it on the fridge.
 > 4. No order? Forward the text to 7726 and delete it.
 > 5. Already typed in your card? Call the number on the back of it now.
 
-Scammers use other big names in the same way. If you get one about a payment or a locked account, see [how to check a scam text from "Apple"](/posts/scam-text-from-apple/). And if you're changing passwords after a scare, [passkeys](/posts/passkeys-vs-passwords-what-actually-changes-for-security-teams/) are worth knowing about: they let you sign in with your face, fingerprint or screen lock, and don't work on look-alike sites. That article was written for workplaces, but its first section is useful to anyone.
+Scammers use other big names in the same way. If you get one about a payment or a locked account, see [how to check a scam text from "Apple"](/posts/scam-text-from-apple/). Texts claiming you owe a fine work the same way: see [how to spot a fake DMV ticket text](/posts/dmv-scam-text/). And if you're changing passwords after a scare, [passkeys](/posts/passkeys-vs-passwords-what-actually-changes-for-security-teams/) are worth knowing about: they let you sign in with your face, fingerprint or screen lock, and don't work on look-alike sites. That article was written for workplaces, but its first section is useful to anyone.
 
 ## Sources and verification
 
