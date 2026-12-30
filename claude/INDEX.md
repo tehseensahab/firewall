@@ -206,3 +206,4 @@ fedex-scam-text | FedEx Scam Text? How to Check Your Package Safely | 2026-12-21
 ai-scam-calls | AI Scam Calls That Sound Like Family: How to Check | 2026-12-23 | ["ai-security"] | ai scam calls
 report-scam-text-messages | Report Scam Text Messages: iPhone, Android, US and UK | 2026-12-25 | ["fundamentals"] | report scam text messages
 dmv-scam-text | DMV Scam Text? How to Tell If a Ticket Text Is Fake | 2026-12-28 | ["fundamentals"] | dmv scam text
+is-chatgpt-safe | Is ChatGPT Safe? Privacy, Kids and the Settings to Change | 2026-12-30 | ["ai-security"] | is chatgpt safe

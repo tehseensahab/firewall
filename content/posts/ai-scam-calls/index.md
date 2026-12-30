@@ -180,6 +180,8 @@ Write down the time of the call, the number it came from and what was said while
 
 Scammers use the same pressure in texts and calls that pretend to be big companies. If a call claims to be from Apple, see [what to say when "Apple" is on the phone](/posts/scam-text-from-apple/#what-to-say-if-apple-is-on-the-phone). If a text says you missed a parcel, see [how to check a FedEx text safely](/posts/fedex-scam-text/). The rule is the same every time: hang up, then contact them yourself on a number you found.
 
+Wondering whether the AI chat apps themselves are safe to use? See [is ChatGPT safe](/posts/is-chatgpt-safe/) for what to keep out of them and the settings worth changing.
+
 ## Sources and verification
 
 | Important claim | Source | Status |
