@@ -84,3 +84,10 @@ One line per source: domain, page or data path | works / fails (how) | workaroun
 - gov.uk DVLA tips and DVSA parking-fine warning, consumer.ftc.gov 2025/2026 traffic-ticket alerts + "What to do if you were scammed" PDF, ic3.gov PSA240412 (toll) | works | | 2026-12-28
 - ic3.gov PSA251219 and PSA261016 | works but not about DMV/toll texts | | 2026-12-28
 - Hugo builds skip posts dated after current UTC time (runs start ~04:50Z) | set date earlier than now | | 2026-12-28
+## Learned 2026-12-30
+- help.openai.com data-controls articles (7730893, 8983130, help-lb mirror) and 12315553-managing-parental-controls | fails: client_error / SERVER_ERROR | openai.com/index/how-chatgpt-protects-privacy (training + Temporary Chat), help.openai.com/en/articles/12315553--parental-controls-on-chatgpt-faq, 7967234 MFA, 8313401 ages work | 2026-12-30
+- openai.com/policies/row-terms-of-use, openai.com/index/introducing-parental-controls | works | 2026-12-30
+- support.google.com/gemini/answer/13278892 (Android) and 13594961 (Privacy Hub) | works; Android steps only, web steps summarised | 2026-12-30
+- support.microsoft.com Copilot privacy controls | works; page says it covers the older app (new app Aug 18 2026): mark Qualified | 2026-12-30
+- ncsc.gov.uk/blog-post/chatgpt-and-large-language-models-whats-the-risk, ftc.gov press releases 2025/09, malwarebytes.com/blog/news | works | 2026-12-30
+- Unsplash uploads from the "Microsoft Copilot" account | skip (likely AI-generated/brand) | 2026-12-30

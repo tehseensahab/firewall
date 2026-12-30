@@ -6,7 +6,7 @@ categories = ["ai-security"]
 summary = "ChatGPT is fine for everyday tasks if you treat what you type as not fully private. Here is what to keep out of it, the settings worth changing in ChatGPT, Gemini and Copilot, how to spot fake AI apps, and what parents can and can't control."
 description = "ChatGPT is safe for everyday use if you keep private details out. What not to share, settings to change in 5 minutes, fake apps to avoid and teen controls."
 author = "Craig Leslie"
-imageAlt = "Close-up of a person's hands typing on a laptop keyboard at a wooden table, with a phone beside the laptop and a small potted plant in the foreground"
+imageAlt = "Close-up of a person's hands typing on a silver laptop on a wooden table, with a smartphone lying in front of the laptop and a small potted plant blurred in the foreground"
 imageCredit = "Photo by [Jakub Żerdzicki](https://unsplash.com/photos/a-person-typing-on-a-laptop-on-a-wooden-table-W11cPpQAQ_0) on Unsplash"
 takeaways = [
   "ChatGPT is safe enough for everyday jobs like recipes, emails and explanations. The main risk is what you type into it. The phone-safety warnings from security researchers are about fake copies of the app.",
