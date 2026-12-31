@@ -15,7 +15,7 @@ Traditional network security assumed a defensible boundary: a corporate network 
 
 ## Why the network perimeter stopped being the primary boundary
 
-In a cloud environment, an S3 bucket, a database, or an API endpoint is often reachable from anywhere on the internet unless explicitly restricted — and even when network restrictions exist, they're frequently permissive by necessity, since legitimate access (from developers, from other cloud services, from users) also needs to traverse the same public internet. This means the network layer, while still worth hardening, isn't where most access decisions actually get enforced anymore. The enforcement point has moved to IAM: does this identity have permission to perform this action on this resource, evaluated per-request, regardless of what network path the request arrived on.
+In a cloud environment, an S3 bucket (unless [Block Public Access](/posts/s3-block-public-access-what-the-four-settings-do-and-how-to-enforce-them/) is on), a database, or an API endpoint is often reachable from anywhere on the internet unless explicitly restricted — and even when network restrictions exist, they're frequently permissive by necessity, since legitimate access (from developers, from other cloud services, from users) also needs to traverse the same public internet. This means the network layer, while still worth hardening, isn't where most access decisions actually get enforced anymore. The enforcement point has moved to IAM: does this identity have permission to perform this action on this resource, evaluated per-request, regardless of what network path the request arrived on.
 
 ## What this changes practically
 

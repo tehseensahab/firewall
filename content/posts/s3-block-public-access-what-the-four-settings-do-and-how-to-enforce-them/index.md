@@ -2,6 +2,7 @@
 title = "S3 Block Public Access: What the Four Settings Do and How to Enforce Them"
 seoTitle = "S3 Block Public Access: The Four Settings Explained"
 date = 2026-10-08T08:20:00Z
+lastmod = 2026-12-31T15:00:00Z
 tags = ["cloud-security", "iam"]
 categories = ["cloud-security"]
 summary = "New S3 buckets have blocked public access by default since April 2023, but older buckets, account settings and new accounts can still be open. Here is what each setting does and how to enforce all four across an account or an AWS organization."
@@ -20,6 +21,10 @@ takeaways = [
 [[faq]]
 q = "Are new S3 buckets private by default?"
 a = "Yes, for buckets created since AWS's April 2023 change. AWS said all newly created buckets get S3 Block Public Access enabled and ACLs disabled by default, whether created through the console, API, CLI, SDKs or CloudFormation. Buckets created before the change in your Region keep their existing settings."
+
+[[faq]]
+q = "Does \"Block all public access\" checked mean public access is on or off?"
+a = "Checked means blocking is on, so public access is off. Clearing the box turns the protection off. Even then, a bucket is only public if a bucket policy or ACL also grants public access and the account-level settings allow it."
 
 [[faq]]
 q = "What is the difference between BlockPublicPolicy and RestrictPublicBuckets?"
@@ -56,6 +61,27 @@ An ACL (access control list) is the older per-bucket and per-object permission m
 The pairs matter. `BlockPublicPolicy` alone stops a new public policy but leaves an existing one working. `RestrictPublicBuckets` alone neutralizes an existing public policy but lets someone attach a new one. AWS recommends turning on all four.
 
 One warning from AWS's documentation is worth repeating: "Block public access settings don't alter existing policies or ACLs. Therefore, removing a block public access setting causes a bucket or object with a public policy or ACL to again be publicly accessible." The settings are a shield over your policies, not a cleanup of them.
+
+## Does ticking "Block all public access" turn blocking on or off?
+
+Ticked means blocking is **on** and the bucket is protected. Clearing the box turns blocking **off**. AWS's instructions for public websites say to "Clear Block all public access", which means removing the protection, so do not follow that step unless the bucket is meant to be public.
+
+| In the S3 console | Effect |
+|---|---|
+| "Block all public access" ticked | All four settings on for this bucket |
+| "Block all public access" cleared | The four settings can be off, so a public policy or ACL can take effect |
+| Cleared on the bucket, but on for the account | Still blocked, because S3 applies the most restrictive combination |
+
+To change it, open the bucket, choose **Permissions**, then **Edit** under **Block public access (bucket settings)**, and save. Clearing the box does not publish anything by itself: a bucket is only public if a policy or ACL also grants access. If you cleared it and the bucket is still blocked, check the account-level settings; AWS shows a note under the bucket settings when they are on.
+
+The four checkboxes underneath match the four settings above:
+
+| Checkbox is about | API setting |
+|---|---|
+| Access granted through **new** ACLs | `BlockPublicAcls` |
+| Access granted through **any** ACLs | `IgnorePublicAcls` |
+| Access granted through **new** public bucket or access point policies | `BlockPublicPolicy` |
+| Public **and cross-account** access through **any** public bucket or access point policies | `RestrictPublicBuckets` |
 
 ## What S3 counts as "public"
 
@@ -225,12 +251,14 @@ Block Public Access does not cover everything. AWS's documentation advises also 
 
 ## Sources and verification
 
-Checked on October 8, 2026. We did not run the CLI commands or the audit script against a live AWS account.
+Checked on October 8, 2026; the console section was added on December 31, 2026. We did not run the CLI commands or the audit script against a live AWS account.
 
 | Important claim | Source | Verification |
 |---|---|---|
 | Behavior of the four settings; settings do not alter existing policies or ACLs; most restrictive combination applies; definition of public for ACLs and policies; access point rules; recommendation to enable all four; check identity and KMS policies too; Access Analyzer can disagree | [AWS, Blocking public access to your Amazon S3 storage](https://docs.aws.amazon.com/AmazonS3/latest/userguide/access-control-block-public-access.html) | Verified |
 | Account-level CLI command, required permission, access denied under organization policy | [AWS CLI reference, s3control put-public-access-block](https://docs.aws.amazon.com/cli/latest/reference/s3control/put-public-access-block.html) | Verified |
+| Console steps; clearing the box turns the bucket settings off; note shown when account settings are on | [AWS, Setting permissions for website access](https://docs.aws.amazon.com/AmazonS3/latest/userguide/WebsiteAccessPermissionsReqd.html) | Verified |
+| Console checkboxes cover new or any ACLs, and new or any public policies | [AWS Lightsail, Restrict public access to buckets](https://docs.aws.amazon.com/lightsail/latest/userguide/amazon-lightsail-block-public-access-for-buckets.html) | Qualified: matching to API names is ours, from the setting descriptions |
 | Bucket-level GET returns bucket configuration only | [AWS API reference, GetPublicAccessBlock](https://docs.aws.amazon.com/AmazonS3/latest/API/API_GetPublicAccessBlock.html) | Verified |
 | `IsPublic` meaning | [AWS API reference, GetBucketPolicyStatus](https://docs.aws.amazon.com/AmazonS3/latest/API/API_GetBucketPolicyStatus.html) | Verified |
 | Organization-level enforcement announced November 26, 2025; inheritance; no additional charge | [AWS What's New, November 26, 2025](https://aws.amazon.com/about-aws/whats-new/2025/11/amazon-s3-block-public-access-organization-level-enforcement/) | Verified |
