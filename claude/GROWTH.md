@@ -7,8 +7,95 @@ One entry per week, newest on top. Each entry records the data, what we changed 
 
 ## Current plan (read by the publishing runs)
 - Cadence: Mon/Wed/Fri, 1 deep article per run (from Dec 7). Refresh an existing post when no topic passes the quality gates.
-- Priority: get pages back into Google's index. Depth and originality matter more than coverage.
+- Priority (discovery pivot, Jan 1): get new posts crawled. Before each new post, add internal links to the uncrawled posts from pages Google crawled recently, and earn at least one external link (e.g. Medium) per new post. Depth and originality still matter more than coverage.
 - Topics: CVE-record cluster and SSRF depth follow-ups (the only posts still showing in the top 3). No generic head-term explainers.
+
+---
+
+## Week 12 — Dec 24–30, 2026 (reviewed Fri Jan 1)
+
+The log has no Dec 25 review, so Dec 17–23 has no entry of its own. It is the comparison week here and is backfilled in History. The index comparison is against Dec 18.
+
+### Scorecard
+| Metric | This week | Last week (Dec 17–23) | Change |
+|---|---|---|---|
+| Clicks | 0 | 0 | 0 |
+| Impressions | 2 | 0 | +2 |
+| Avg position | 1.0 | — (no impressions) | n/a (2 impressions: not meaningful) |
+| Posts published | 3 | 3 | 0 |
+| Posts refreshed | 0 | 0 | 0 |
+| Index sample: indexed | 1 of 8 | 1 of 8 (Dec 18) | 0 |
+| Newest 8 posts: crawled | 1 of 8 | 0 of 6 (Dec 18) | +1 |
+
+Posts published: Report Scam Text Messages (`report-scam-text-messages`, Dec 25), DMV Scam Text (`dmv-scam-text`, Dec 28), Is ChatGPT Safe? (`is-chatgpt-safe`, Dec 30). Comparison week: Scam Text From Apple (Dec 18), FedEx Scam Text (Dec 21), AI Scam Calls (Dec 23). No `lastmod` in the window (S3 Block Public Access got `lastmod` Dec 31, after it).
+
+### Index check
+| URL | Status | Last crawl | vs Dec 18 |
+|---|---|---|---|
+| / | Indexed | Jan 1 | same |
+| ssrf-explained | Crawled – currently not indexed | Dec 6 | same |
+| cisa-kev-json-feed | Crawled – currently not indexed | Oct 26 | same |
+| cve-record-states | Crawled – currently not indexed | Nov 30 | same |
+| epss-data-feed-columns | Crawled – currently not indexed | Oct 16 | same |
+| verify-signed-container-images | Crawled – currently not indexed | Nov 30 | same |
+| the-api-key-mistakes | Crawled – currently not indexed | Oct 30 | same |
+| is-chatgpt-safe (newest, Dec 30) | URL is unknown to Google | never | new |
+
+Discovery check (the 8 newest posts before this week): IMDSv2 hop limit (Dec 7) **crawled Jan 1, not indexed**; its only referring page is a Medium copy of the post. Still "URL is unknown to Google": Python URL parsing (Dec 9), CVE ID Reserved (Dec 11), DNS rebinding (Dec 14), Azure IMDS (Dec 16), Scam Text From Apple (Dec 18), FedEx (Dec 21), AI scam calls (Dec 23). Extra: the CSP post (impression this week) was crawled Jan 1, not indexed; `/tags/access-control/` is "Crawled – currently not indexed", last crawled Oct 4 (before tag pages went noindex).
+
+Sitemaps: sitemap.xml 225 URLs, read Dec 31, 0 errors. **news-sitemap.xml 0 URLs, 1 error**, read Dec 27 (was 6 URLs, 0 errors). Interpretation: the template lists only posts from the last 2 days, and on Dec 27 there were none, so Google read an empty file.
+
+### Top pages
+| Page | Impressions | Clicks | Position |
+|---|---|---|---|
+| / | 2 (last week 0) | 0 | 1.0 |
+| CSP strict nonce policy | 1 (0) | 0 | 5.0 |
+| /tags/ | 1 (0) | 0 | 2.0 |
+| /tags/access-control/ | 1 (0) | 0 | 3.0 |
+| /tags/supply-chain/ | 1 (0) | 0 | 4.0 |
+
+Page rows add up to 6 but the property total is 2 (GSC counts by page and by property differently). Impressions fell on Dec 25 and Dec 29. The query report is empty; Google hides low-volume queries.
+
+### Working
+- Homepage indexed and recrawled Jan 1; main sitemap read Dec 31 with 0 errors.
+- Cadence held: 3 everyday-reader posts, on plan (items 4–6 of 12).
+- First new post crawled since Dec 7 (IMDSv2). Interpretation: its only referrer is the Medium copy, which suggests external links help discovery. One case only.
+
+### Not working
+- Index sample flat at 1 of 8 for three weeks; no old post came back.
+- 7 of the 8 newest posts plus this week's 3 are still unknown to Google, including everyday-reader posts 10–14 days old. Interpretation: the switch to everyday topics has not changed crawling; discovery is the bottleneck.
+- news-sitemap.xml shows an error when it is empty between posts.
+
+### Changes made this week
+- 3 posts published (above), each linked from earlier scam posts (git log Dec 25, 28, 30).
+- No technical changes in the window. Just after it: S3 Block Public Access refresh (Dec 31, #4) and Is ChatGPT Safe for Confidential Information (Jan 1).
+- Comparison week (Dec 17–23): IndexNow for Bing (Dec 17), refreshes of symmetric vs asymmetric and data minimization (#1, #2), author bio updates (#3), 3 posts.
+
+### Score last week's plan (Week 11)
+1. 3 posts in Dec 17–23 (Apple, FedEx, AI scam calls): **done**. Result: none crawled yet.
+2. At least 3 of 8 newest crawled: **not done**. 1 of 8 (IMDSv2).
+3. Owner requests indexing for 5 URLs: **not done / no record**. Scam Text From Apple is still unknown to Google, which suggests no request was made.
+4. At least 2 of 8 indexed: **not done**. 1 of 8.
+5. Owner records Pages report totals: **not done** (no figures recorded).
+
+### Plan for next week (score these on Jan 8)
+1. Internal links: link each of the 10 uncrawled posts from at least 2 pages Google crawled in the last 30 days (homepage, CSP post, IMDSv2 post, the-api-key-mistakes). Target: 10 of 10 by Jan 6.
+2. External links: one external page (Medium or Flipboard) linking to each new post (Jan 4, Jan 6) and to 3 of the older uncrawled posts. Target: 5 links, logged in the editorial logs.
+3. Owner: GSC → URL Inspection → Request indexing for Scam Text From Apple, FedEx, AI scam calls, DMV and Is ChatGPT Safe. Target: 5 requested by Jan 6.
+4. Fix the empty news sitemap (e.g. widen it to 7 days, or drop it from robots.txt and GSC). Target: no sitemap errors by Jan 8.
+5. Discovery check on the 10 uncrawled posts. Target: at least 3 of 10 crawled; index sample at least 2 of 8.
+
+### Pivot triggers
+- Fix-only (index sample 2 of 8 or lower after 3 weeks from Dec 4): **fired** (1 of 8 on Jan 1). It says "no new posts", which changes cadence, so it was not applied; see owner decision 1.
+- Discovery (fewer than 3 of the 8 newest crawled by Jan 1): **fired** (1 of 8). **Pivot applied: discovery** — "Current plan" priority now puts internal and external links first. Cadence unchanged.
+- New: at least 3 of 10 crawled but none indexed by Jan 15 → treat it as a quality judgement, not discovery; stop link pushes and review post depth.
+- New: still 0–1 of 10 crawled by Jan 15 after items 1–2 → owner decides on pausing new posts until discovery improves.
+- Indexed count rising → hold 3 posts a week; only increase volume after impressions are above 150/week for 2 weeks in a row. Not fired.
+
+### Decision needed (owner)
+1. The fix-only trigger has fired and says "no new posts"; the everyday-reader plan (DAILY.md) says Mon/Wed/Fri to Jan 13, then Wednesdays. Which wins? The discovery trigger also says links "before more posts". Until you decide, publishing continues on DAILY.md.
+2. Still open from Dec 18: "Current plan" still lists CVE-record and SSRF topics, replaced by the Dec 16 decision. OK to rewrite that line?
+3. Carry-over owner actions from Week 11 (Request indexing, Pages report totals) are still undone; they can only be done in the GSC web UI.
 
 ---
 
@@ -147,6 +234,8 @@ Sitemaps are healthy: sitemap.xml has 381 URLs (read Nov 22) and news-sitemap.xm
 | Nov 26–Dec 2 | 13 | 0 | 21 |
 | Dec 3–9 (no review, backfilled Dec 18) | 3 | 0 | 7 |
 | Dec 10–16 | 2 | 0 | 3 |
+| Dec 17–23 (no review, backfilled Jan 1) | 0 | 0 | 3 |
+| Dec 24–30 | 2 | 0 | 3 |
 
 Impressions peaked at 451 in the week of Oct 15–21. They dropped by about 97% from Oct 26, and the drop matches the last crawl dates of the deindexed posts. Publishing about 20 posts a week (194 in 10 weeks) did not bring them back.
 
