@@ -70,3 +70,7 @@ One line per source: domain, page or data path | works / fails (how) | workaroun
 - support.microsoft.com Copilot privacy controls | works; page says it covers the older app (new app Aug 18 2026): mark Qualified | 2026-12-30
 - ncsc.gov.uk/blog-post/chatgpt-and-large-language-models-whats-the-risk, ftc.gov press releases 2025/09, malwarebytes.com/blog/news | works | 2026-12-30
 - Unsplash uploads from the "Microsoft Copilot" account | skip (likely AI-generated/brand) | 2026-12-30
+## Learned 2027-01-01
+- help.openai.com 8809935 (delete chats), 8983778 (file retention), 7943629 (shared links); openai.com/enterprise-privacy, /index/introducing-chatgpt-health, /index/memory-and-new-controls-for-chatgpt | works | help 8590148 (memory) client_error: use the memory announcement (qualify menu path) | 2027-01-01
+- hhs.gov access-right-health-apps-apis (HIPAA ends at non-covered apps), consumer.ftc.gov free-credit-freezes-are-here, identitytheft.gov/assets/pdf/Data_Breach.pdf, cifas.org.uk/pr | works | identitytheft.gov/Info-Lost-or-Stolen returns metadata only and out.identitytheft.gov ROBOTS_UNREACHABLE: quote the PDF, link the page | 2027-01-01
+- ico.org.uk personal-data-breaches guide | client_error | | 2027-01-01
