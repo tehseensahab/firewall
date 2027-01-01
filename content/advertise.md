@@ -3,7 +3,7 @@ title = "Advertise / Guest Post"
 description = "How to inquire about a guest contribution placement on FirewallSync."
 +++
 
-FirewallSync accepts a limited number of guest contributions from writers and agencies in the security and IT space.
+FirewallSync accepts a limited number of paid guest contributions from writers and agencies in the security and IT space.
 
 **What we're looking for:** original, specific writing on cybersecurity, IT operations, or engineering process — no thin AI-generated filler, no more than one contextual link back to your site.
 
@@ -19,6 +19,6 @@ Any article placed in exchange for payment is sponsored content. It carries a sp
 
 We write for software engineers, application and cloud security engineers, security analysts, engineering managers and technical founders. Topics that fit best are [AppSec and APIs](/categories/appsec/), [identity and access](/categories/identity-access/), [cloud security](/categories/cloud-security/), [security operations](/categories/security-operations/) and [AI security](/categories/ai-security/).
 
-## Not promoting anything?
+## Prices
 
-Editorial guest articles are free to publish and are chosen on merit. See [Write for Us](/write-for-us/) for what makes a good pitch.
+Guest posts are $35 standard (48 to 72 hours) or $70 express (12 hours). Link insertions in existing articles are $10 per link. We don't publish free guest posts. See [Write for Us](/write-for-us/) for the full terms and what makes a good pitch.

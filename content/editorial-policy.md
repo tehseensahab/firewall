@@ -46,6 +46,7 @@ Our editorial decisions are ours. No company can pay to be covered, to be ranked
 - **Sponsored content** is labeled as sponsored at the top of the article, before the reader reaches the content. See [Advertise](/advertise/).
 - **Affiliate links**, if an article contains any, are disclosed at the top of that article. A commission never decides whether a product is recommended.
 - Any article placed in exchange for payment is sponsored content and is labeled the same way, whoever wrote it.
+- **Paid links** added to an existing article are labeled as paid and marked `rel="sponsored"`. We don't add them to reviews, rankings or recommendations.
 
 ## Dating and updates
 
@@ -57,7 +58,7 @@ We correct errors when we find them or when readers point them out. Significant 
 
 ## Guest contributions
 
-We publish guest articles from practitioners. Guest posts meet the same sourcing and verification standards as our own articles, are edited and fact-checked by us, and carry the writer's byline. See [Write for Us](/write-for-us/).
+We publish paid guest articles, labeled as sponsored. Guest posts meet the same sourcing and verification standards as our own articles, are edited and fact-checked by us, and carry the writer's byline. See [Write for Us](/write-for-us/).
 
 ## Contact
 
