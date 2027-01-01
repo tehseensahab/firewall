@@ -77,7 +77,7 @@ Use this before you type something in. It works for ChatGPT, Gemini, Copilot or 
 | Explaining a letter or a bill (with your details blacked out) | Family problems that name real people | Social Security, National Insurance, passport or licence numbers |
 | Homework help, learning something new | Anything about your job or employer | Other people's private photos, addresses or numbers |
 
-If you're unsure, take the names and numbers out first. "My landlord wants £X" works just as well as a copy of the letter with your address on it.
+If you're unsure, take the names and numbers out first. "My landlord wants £X" works just as well as a copy of the letter with your address on it. For work files, medical records and ID numbers, and what to do if you already pasted one, see [Is ChatGPT safe for confidential information?](/posts/is-chatgpt-safe-for-confidential-information/)
 
 ## The settings worth changing (about five minutes)
 
