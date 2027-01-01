@@ -1,10 +1,26 @@
 +++
 title = "Write for Us"
 seoTitle = "Write for Us: Cybersecurity Guest Posts | FirewallSync"
-description = "Pitch FirewallSync: practical, sourced security writing from engineers and practitioners on AppSec, identity, cloud, security operations and AI security. What we publish and how to pitch."
+description = "Pitch FirewallSync: practical, sourced security writing from engineers and practitioners on AppSec, identity, cloud, security operations and AI security. Paid guest posts: prices, turnaround, what we publish and how to pitch."
 +++
 
 FirewallSync publishes practical, technically accurate security writing for software engineers, security practitioners and the people who lead them. If you have fixed something real, run an incident, rolled out a control across a fleet, or know a tool well enough to explain where it breaks, we want to hear from you.
+
+## Prices and turnaround
+
+We only publish paid guest posts. We don't accept free guest posts, link exchanges or commission deals.
+
+| Option | Price | Turnaround |
+|---|---|---|
+| Standard guest post | $35 | 48 to 72 hours |
+| Express guest post | $70 | 12 hours |
+| Link insertion in an existing article | $10 per link | Agreed by email |
+
+Turnaround starts when we have both your payment and a final draft that meets our standards. Payment is by Wise or ACH, after we approve your topic and before publication. Paying doesn't guarantee approval: we review and edit every article.
+
+Every paid article is labeled "Sponsored" at the top, and its links are marked `rel="sponsored"`.
+
+**Link insertions** must be relevant to the article and useful to readers. They are marked `rel="sponsored"` and labeled as paid links. We don't add paid links to reviews, rankings or recommendations, and we don't change an article's facts or conclusions for a sponsor.
 
 ## Topics we cover
 
@@ -43,7 +59,7 @@ We edit every piece for accuracy, clarity and length, and you approve the final 
 
 ## Byline and links
 
-Accepted articles carry your name, a short bio and one link to your site or professional profile. Editorial guest articles are free to publish and are chosen on merit. If you want to promote a product or company, or are pitching on behalf of a client, see [Advertise](/advertise/): paid placements are labeled as sponsored.
+Accepted articles carry your name, a short bio and one link to your site or professional profile. All guest articles are paid and labeled as sponsored. If you are pitching on behalf of a client, tell us who the client is. See [Advertise](/advertise/) for how paid placements work.
 
 ## How to pitch
 
@@ -53,5 +69,6 @@ Email **editorial@firewallsync.com** with:
 2. An outline, or a draft if you have one
 3. Your name, role, a one-line bio and links to anything you have written before
 4. Any affiliations to disclose
+5. Your choice of standard ($35) or express ($70), and confirmation that you accept the fee. We don't reply to requests for free posts.
 
 Please pitch before writing a full draft, so we can check the topic isn't already scheduled. If we don't reply within two weeks, feel free to pitch it elsewhere.

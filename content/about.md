@@ -26,7 +26,7 @@ Articles carry the name of their writer. Our writers:
 
 {{< writers >}}
 
-Pieces without a named writer appear under FirewallSync Editorial. We also publish guest contributions from practitioners; see [Write for Us](/write-for-us/).
+Pieces without a named writer appear under FirewallSync Editorial. We also publish paid guest contributions, labeled as sponsored; see [Write for Us](/write-for-us/).
 
 ## Money and independence
 
